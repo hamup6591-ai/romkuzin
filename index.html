@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ادستيلر ديجتال - خدمات اوريدو</title>
+    <title>AdStiller Digital - Ooredoo Services</title>
     <style>
         * {
             margin: 0;
@@ -106,13 +106,23 @@
             height: 100%;
             background: #fff;
             z-index: 2001;
-            transition: right 0.3s ease;
+            transition: 0.3s ease;
             padding: 30px 20px;
             overflow-y: auto;
         }
 
+        [dir="ltr"] .side-menu {
+            right: auto;
+            left: -300px;
+        }
+
         .side-menu.active {
             right: 0;
+        }
+
+        [dir="ltr"] .side-menu.active {
+            right: auto;
+            left: 0;
         }
 
         .side-menu-close {
@@ -279,6 +289,10 @@
             transition: 0.3s;
         }
 
+        [dir="ltr"] .faq-question {
+            text-align: left;
+        }
+
         .faq-question:hover {
             background: #fafafa;
         }
@@ -289,8 +303,7 @@
             fill: #d32f2f;
             transition: transform 0.3s;
             flex-shrink: 0;
-            margin-left: 0;
-            margin-right: 15px;
+            margin-inline-start: 15px;
         }
 
         .faq-item.active .faq-question .arrow {
@@ -426,6 +439,22 @@
             color: #888;
         }
 
+        /* Language visibility */
+        [data-lang-en] { display: none; }
+        [data-lang-ar] { display: inline; }
+        [dir="ltr"] [data-lang-en] { display: inline; }
+        [dir="ltr"] [data-lang-ar] { display: none; }
+        span[data-lang-en], span[data-lang-ar] { display: inline; }
+        [dir="ltr"] span[data-lang-en] { display: inline; }
+        [dir="ltr"] span[data-lang-ar] { display: none; }
+        div[data-lang-en], div[data-lang-ar],
+        p[data-lang-en], p[data-lang-ar],
+        strong[data-lang-en], strong[data-lang-ar] { display: block; }
+        [dir="ltr"] div[data-lang-en], [dir="ltr"] p[data-lang-en],
+        [dir="ltr"] strong[data-lang-en] { display: block; }
+        [dir="ltr"] div[data-lang-ar], [dir="ltr"] p[data-lang-ar],
+        [dir="ltr"] strong[data-lang-ar] { display: none; }
+
         /* Responsive */
         @media (max-width: 768px) {
             .hero h1 {
@@ -456,17 +485,21 @@
 
 <!-- Header -->
 <header class="header">
-    <button class="hamburger" id="menuBtn" aria-label="القائمة">
+    <button class="hamburger" id="menuBtn" aria-label="Menu">
         <span></span>
         <span></span>
         <span></span>
     </button>
 
-    <div class="header-logo">ادستيلر ديجتال</div>
+    <div class="header-logo">
+        <span data-lang-ar>ادستيلر ديجتال</span>
+        <span data-lang-en>AdStiller Digital</span>
+    </div>
 
     <button class="lang-toggle" id="langToggle">
         <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
-        EN
+        <span data-lang-ar>EN</span>
+        <span data-lang-en>AR</span>
     </button>
 </header>
 
@@ -475,224 +508,336 @@
 <nav class="side-menu" id="sideMenu">
     <button class="side-menu-close" id="menuClose">&times;</button>
     <ul>
-        <li><a href="#services">الخدمات</a></li>
-        <li><a href="#about">من نحن</a></li>
-        <li><a href="#faq">الأسئلة الشائعة</a></li>
-        <li><a href="#legal">الصفحات القانونية</a></li>
-        <li><a href="#contact">تواصل معنا</a></li>
+        <li><a href="#services"><span data-lang-ar>الخدمات</span><span data-lang-en>Services</span></a></li>
+        <li><a href="#about"><span data-lang-ar>من نحن</span><span data-lang-en>About Us</span></a></li>
+        <li><a href="#faq"><span data-lang-ar>الأسئلة الشائعة</span><span data-lang-en>FAQ</span></a></li>
+        <li><a href="#legal"><span data-lang-ar>الصفحات القانونية</span><span data-lang-en>Legal Pages</span></a></li>
+        <li><a href="#contact"><span data-lang-ar>تواصل معنا</span><span data-lang-en>Contact Us</span></a></li>
     </ul>
 </nav>
 
 <!-- Hero -->
 <section class="hero">
-    <h1>خدمات اوريدو الرقمية</h1>
-    <p>اشحن خطك، ادفع فواتيرك، وأعد تعبئة رصيدك بكل سهولة وأمان من خلال ادستيلر ديجتال</p>
+    <h1>
+        <span data-lang-ar>خدمات اوريدو الرقمية</span>
+        <span data-lang-en>Ooredoo Digital Services</span>
+    </h1>
+    <p data-lang-ar>اشحن خطك، ادفع فواتيرك، وأعد تعبئة رصيدك بكل سهولة وأمان من خلال ادستيلر ديجتال</p>
+    <p data-lang-en>Recharge your line, pay your bills, and top up your balance easily and securely through AdStiller Digital</p>
 </section>
 
 <!-- Service Buttons -->
 <section class="services-section" id="services">
     <a href="#" class="service-btn">
         <svg viewBox="0 0 24 24"><path d="M17 1H7c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-2-2-2zm0 18H7V5h10v14zm-4.2-5.78v1.75l3.2-2.99L12.8 9v1.7c-3.11.43-4.35 2.56-4.8 4.7 1.11-1.55 2.69-2.18 4.8-2.18z"/></svg>
-        تعبئة خط اوريدو
+        <span data-lang-ar>تعبئة خط اوريدو</span>
+        <span data-lang-en>Ooredoo Line Recharge</span>
     </a>
     <a href="#" class="service-btn">
         <svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm-1 7V3.5L18.5 9H13zM6 20V4h5v5c0 .55.45 1 1 1h5v10H6zm8-6h-4v-2h4v2zm0 3h-4v-2h4v2z"/></svg>
-        دفع فواتير اوريدو
+        <span data-lang-ar>دفع فواتير اوريدو</span>
+        <span data-lang-en>Ooredoo Bill Payment</span>
     </a>
     <a href="#" class="service-btn">
         <svg viewBox="0 0 24 24"><path d="M21 18v1c0 1.1-.9 2-2 2H5c-1.1 0-2-.9-2-2V5c0-1.1.9-2 2-2h14c1.1 0 2 .9 2 2v1h-9c-1.1 0-2 .9-2 2v8c0 1.1.9 2 2 2h9zm-9-2h10V8H12v8zm4-2.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg>
-        اعادة تعبئة رصيد اوريدو
+        <span data-lang-ar>اعادة تعبئة رصيد اوريدو</span>
+        <span data-lang-en>Ooredoo Balance Top-Up</span>
     </a>
 </section>
 
 <!-- About -->
 <section class="about-section" id="about">
     <div class="about-card">
-        <h2 class="section-title">من نحن</h2>
-        <p>ادستيلر ديجتال للتسويق وتقنية المعلومات هي شركة متخصصة في تقديم الحلول الرقمية وخدمات تقنية المعلومات. نقدم خدمات تعبئة الرصيد ودفع الفواتير لعملاء اوريدو بأعلى معايير الأمان والسرعة.</p>
+        <h2 class="section-title">
+            <span data-lang-ar>من نحن</span>
+            <span data-lang-en>About Us</span>
+        </h2>
+        <p data-lang-ar>ادستيلر ديجتال للتسويق وتقنية المعلومات هي شركة متخصصة في تقديم الحلول الرقمية وخدمات تقنية المعلومات. نقدم خدمات تعبئة الرصيد ودفع الفواتير لعملاء اوريدو بأعلى معايير الأمان والسرعة.</p>
+        <p data-lang-en>AdStiller Digital for Marketing and Information Technology is a company specializing in providing digital solutions and IT services. We offer balance recharge and bill payment services for Ooredoo customers with the highest standards of security and speed.</p>
     </div>
 </section>
 
 <!-- FAQ -->
 <section class="faq-section" id="faq">
-    <h2 class="section-title">الأسئلة الشائعة</h2>
+    <h2 class="section-title">
+        <span data-lang-ar>الأسئلة الشائعة</span>
+        <span data-lang-en>Frequently Asked Questions</span>
+    </h2>
     <br>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>كيف يمكنني تعبئة خط اوريدو عبر ادستيلر ديجتال؟</span>
+            <span>
+                <span data-lang-ar>كيف يمكنني تعبئة خط اوريدو عبر ادستيلر ديجتال؟</span>
+                <span data-lang-en>How can I recharge my Ooredoo line through AdStiller Digital?</span>
+            </span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
         <div class="faq-answer">
-            <div class="faq-answer-inner">يمكنك تعبئة خطك بسهولة من خلال الضغط على زر "تعبئة خط اوريدو" في الصفحة الرئيسية، ثم إدخال رقم هاتفك واختيار قيمة التعبئة المناسبة والدفع عبر وسائل الدفع المتاحة.</div>
+            <div class="faq-answer-inner">
+                <span data-lang-ar>يمكنك تعبئة خطك بسهولة من خلال الضغط على زر "تعبئة خط اوريدو" في الصفحة الرئيسية، ثم إدخال رقم هاتفك واختيار قيمة التعبئة المناسبة والدفع عبر وسائل الدفع المتاحة.</span>
+                <span data-lang-en>You can easily recharge your line by clicking the "Ooredoo Line Recharge" button on the homepage, then entering your phone number, selecting the appropriate recharge amount, and paying through the available payment methods.</span>
+            </div>
         </div>
     </div>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>ما هي طرق الدفع المتاحة في ادستيلر ديجتال؟</span>
+            <span>
+                <span data-lang-ar>ما هي طرق الدفع المتاحة في ادستيلر ديجتال؟</span>
+                <span data-lang-en>What payment methods are available at AdStiller Digital?</span>
+            </span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
         <div class="faq-answer">
-            <div class="faq-answer-inner">نوفر عدة طرق للدفع تشمل البطاقات الائتمانية (فيزا وماستركارد)، والتحويل البنكي، والدفع الإلكتروني لضمان سهولة وأمان المعاملات.</div>
+            <div class="faq-answer-inner">
+                <span data-lang-ar>نوفر عدة طرق للدفع تشمل البطاقات الائتمانية (فيزا وماستركارد)، والتحويل البنكي، والدفع الإلكتروني لضمان سهولة وأمان المعاملات.</span>
+                <span data-lang-en>We offer several payment methods including credit cards (Visa and Mastercard), bank transfers, and electronic payment to ensure ease and security of transactions.</span>
+            </div>
         </div>
     </div>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>هل خدمات ادستيلر ديجتال آمنة؟</span>
+            <span>
+                <span data-lang-ar>هل خدمات ادستيلر ديجتال آمنة؟</span>
+                <span data-lang-en>Are AdStiller Digital services secure?</span>
+            </span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
         <div class="faq-answer">
-            <div class="faq-answer-inner">نعم، نستخدم أحدث تقنيات التشفير وحماية البيانات لضمان أمان جميع معاملاتك. جميع البيانات محمية وفقاً لأعلى المعايير الدولية.</div>
+            <div class="faq-answer-inner">
+                <span data-lang-ar>نعم، نستخدم أحدث تقنيات التشفير وحماية البيانات لضمان أمان جميع معاملاتك. جميع البيانات محمية وفقاً لأعلى المعايير الدولية.</span>
+                <span data-lang-en>Yes, we use the latest encryption and data protection technologies to ensure the security of all your transactions. All data is protected according to the highest international standards.</span>
+            </div>
         </div>
     </div>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>كم يستغرق وصول التعبئة بعد الدفع؟</span>
+            <span>
+                <span data-lang-ar>كم يستغرق وصول التعبئة بعد الدفع؟</span>
+                <span data-lang-en>How long does it take for the recharge to arrive after payment?</span>
+            </span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
         <div class="faq-answer">
-            <div class="faq-answer-inner">تتم التعبئة فوراً بعد إتمام عملية الدفع بنجاح. في حالات نادرة قد يستغرق الأمر حتى 5 دقائق.</div>
+            <div class="faq-answer-inner">
+                <span data-lang-ar>تتم التعبئة فوراً بعد إتمام عملية الدفع بنجاح. في حالات نادرة قد يستغرق الأمر حتى 5 دقائق.</span>
+                <span data-lang-en>The recharge is processed instantly after successful payment. In rare cases, it may take up to 5 minutes.</span>
+            </div>
         </div>
     </div>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>هل يمكنني دفع فاتورة اوريدو لشخص آخر عبر ادستيلر ديجتال؟</span>
+            <span>
+                <span data-lang-ar>هل يمكنني دفع فاتورة اوريدو لشخص آخر عبر ادستيلر ديجتال؟</span>
+                <span data-lang-en>Can I pay an Ooredoo bill for someone else through AdStiller Digital?</span>
+            </span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
         <div class="faq-answer">
-            <div class="faq-answer-inner">نعم، يمكنك دفع فاتورة أي رقم اوريدو سواء كان رقمك الشخصي أو رقم شخص آخر. فقط أدخل رقم الهاتف المراد دفع فاتورته.</div>
+            <div class="faq-answer-inner">
+                <span data-lang-ar>نعم، يمكنك دفع فاتورة أي رقم اوريدو سواء كان رقمك الشخصي أو رقم شخص آخر. فقط أدخل رقم الهاتف المراد دفع فاتورته.</span>
+                <span data-lang-en>Yes, you can pay the bill for any Ooredoo number, whether it's your personal number or someone else's. Simply enter the phone number you wish to pay the bill for.</span>
+            </div>
         </div>
     </div>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>ما هي فئات التعبئة المتاحة في ادستيلر ديجتال؟</span>
+            <span>
+                <span data-lang-ar>ما هي فئات التعبئة المتاحة في ادستيلر ديجتال؟</span>
+                <span data-lang-en>What recharge denominations are available at AdStiller Digital?</span>
+            </span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
         <div class="faq-answer">
-            <div class="faq-answer-inner">نوفر فئات تعبئة متعددة تبدأ من أقل قيمة وحتى أعلى قيمة متاحة، لتناسب جميع احتياجاتك. يمكنك اختيار الفئة المناسبة أثناء عملية التعبئة.</div>
+            <div class="faq-answer-inner">
+                <span data-lang-ar>نوفر فئات تعبئة متعددة تبدأ من أقل قيمة وحتى أعلى قيمة متاحة، لتناسب جميع احتياجاتك. يمكنك اختيار الفئة المناسبة أثناء عملية التعبئة.</span>
+                <span data-lang-en>We offer multiple recharge denominations ranging from the lowest to the highest available values to suit all your needs. You can choose the appropriate denomination during the recharge process.</span>
+            </div>
         </div>
     </div>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>ماذا أفعل إذا لم تصل التعبئة بعد الدفع؟</span>
+            <span>
+                <span data-lang-ar>ماذا أفعل إذا لم تصل التعبئة بعد الدفع؟</span>
+                <span data-lang-en>What should I do if the recharge doesn't arrive after payment?</span>
+            </span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
         <div class="faq-answer">
-            <div class="faq-answer-inner">في حال عدم وصول التعبئة خلال 5 دقائق، يرجى التواصل مع فريق الدعم عبر البريد الإلكتروني أو الهاتف المتوفر في أسفل الصفحة وسنقوم بحل المشكلة فوراً.</div>
+            <div class="faq-answer-inner">
+                <span data-lang-ar>في حال عدم وصول التعبئة خلال 5 دقائق، يرجى التواصل مع فريق الدعم عبر البريد الإلكتروني أو الهاتف المتوفر في أسفل الصفحة وسنقوم بحل المشكلة فوراً.</span>
+                <span data-lang-en>If the recharge doesn't arrive within 5 minutes, please contact our support team via email or phone available at the bottom of the page, and we will resolve the issue immediately.</span>
+            </div>
         </div>
     </div>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>هل تفرض ادستيلر ديجتال رسوماً إضافية على التعبئة؟</span>
+            <span>
+                <span data-lang-ar>هل تفرض ادستيلر ديجتال رسوماً إضافية على التعبئة؟</span>
+                <span data-lang-en>Does AdStiller Digital charge additional fees for recharges?</span>
+            </span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
         <div class="faq-answer">
-            <div class="faq-answer-inner">نحرص على تقديم خدماتنا بأسعار تنافسية. يتم عرض المبلغ الإجمالي شاملاً أي رسوم قبل تأكيد الدفع حتى تكون على علم تام بالتكلفة.</div>
+            <div class="faq-answer-inner">
+                <span data-lang-ar>نحرص على تقديم خدماتنا بأسعار تنافسية. يتم عرض المبلغ الإجمالي شاملاً أي رسوم قبل تأكيد الدفع حتى تكون على علم تام بالتكلفة.</span>
+                <span data-lang-en>We strive to provide our services at competitive prices. The total amount including any fees is displayed before confirming payment so you are fully aware of the cost.</span>
+            </div>
         </div>
     </div>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>هل يمكنني استخدام الخدمة من خارج الدولة؟</span>
+            <span>
+                <span data-lang-ar>هل يمكنني استخدام الخدمة من خارج الدولة؟</span>
+                <span data-lang-en>Can I use the service from outside the country?</span>
+            </span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
         <div class="faq-answer">
-            <div class="faq-answer-inner">نعم، خدماتنا متاحة من أي مكان في العالم. يمكنك تعبئة خطك أو دفع فواتيرك أينما كنت عبر الإنترنت.</div>
+            <div class="faq-answer-inner">
+                <span data-lang-ar>نعم، خدماتنا متاحة من أي مكان في العالم. يمكنك تعبئة خطك أو دفع فواتيرك أينما كنت عبر الإنترنت.</span>
+                <span data-lang-en>Yes, our services are available from anywhere in the world. You can recharge your line or pay your bills wherever you are via the internet.</span>
+            </div>
         </div>
     </div>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>هل أحتاج إلى إنشاء حساب لاستخدام خدمات ادستيلر ديجتال؟</span>
+            <span>
+                <span data-lang-ar>هل أحتاج إلى إنشاء حساب لاستخدام خدمات ادستيلر ديجتال؟</span>
+                <span data-lang-en>Do I need to create an account to use AdStiller Digital services?</span>
+            </span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
         <div class="faq-answer">
-            <div class="faq-answer-inner">يمكنك استخدام الخدمة مباشرة دون الحاجة لإنشاء حساب. ومع ذلك، إنشاء حساب يتيح لك تتبع معاملاتك وحفظ أرقامك المفضلة.</div>
+            <div class="faq-answer-inner">
+                <span data-lang-ar>يمكنك استخدام الخدمة مباشرة دون الحاجة لإنشاء حساب. ومع ذلك، إنشاء حساب يتيح لك تتبع معاملاتك وحفظ أرقامك المفضلة.</span>
+                <span data-lang-en>You can use the service directly without creating an account. However, creating an account allows you to track your transactions and save your favorite numbers.</span>
+            </div>
         </div>
     </div>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>كيف يمكنني التحقق من نجاح عملية الدفع؟</span>
+            <span>
+                <span data-lang-ar>كيف يمكنني التحقق من نجاح عملية الدفع؟</span>
+                <span data-lang-en>How can I verify that my payment was successful?</span>
+            </span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
         <div class="faq-answer">
-            <div class="faq-answer-inner">بعد إتمام الدفع بنجاح، ستتلقى رسالة تأكيد على الشاشة تتضمن رقم العملية. كما سيصلك إشعار على رقم الهاتف المعبأ يؤكد نجاح التعبئة.</div>
+            <div class="faq-answer-inner">
+                <span data-lang-ar>بعد إتمام الدفع بنجاح، ستتلقى رسالة تأكيد على الشاشة تتضمن رقم العملية. كما سيصلك إشعار على رقم الهاتف المعبأ يؤكد نجاح التعبئة.</span>
+                <span data-lang-en>After successful payment, you will receive a confirmation message on screen with the transaction number. You will also receive a notification on the recharged phone number confirming the successful recharge.</span>
+            </div>
         </div>
     </div>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>هل تدعم ادستيلر ديجتال جميع أنواع خطوط اوريدو؟</span>
+            <span>
+                <span data-lang-ar>هل تدعم ادستيلر ديجتال جميع أنواع خطوط اوريدو؟</span>
+                <span data-lang-en>Does AdStiller Digital support all types of Ooredoo lines?</span>
+            </span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
         <div class="faq-answer">
-            <div class="faq-answer-inner">نعم، ندعم جميع أنواع خطوط اوريدو سواء كانت مسبقة الدفع (مفوتر) أو لاحقة الدفع (آجل). جميع الباقات والخطط مدعومة.</div>
+            <div class="faq-answer-inner">
+                <span data-lang-ar>نعم، ندعم جميع أنواع خطوط اوريدو سواء كانت مسبقة الدفع (مفوتر) أو لاحقة الدفع (آجل). جميع الباقات والخطط مدعومة.</span>
+                <span data-lang-en>Yes, we support all types of Ooredoo lines, whether prepaid or postpaid. All packages and plans are supported.</span>
+            </div>
         </div>
     </div>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>كيف يمكنني التواصل مع فريق دعم ادستيلر ديجتال؟</span>
+            <span>
+                <span data-lang-ar>كيف يمكنني التواصل مع فريق دعم ادستيلر ديجتال؟</span>
+                <span data-lang-en>How can I contact AdStiller Digital support team?</span>
+            </span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
         <div class="faq-answer">
-            <div class="faq-answer-inner">يمكنك التواصل معنا عبر البريد الإلكتروني Romkuzin@gmail.com أو الاتصال على الرقم 504370089-971+ وسيسعد فريقنا بمساعدتك.</div>
+            <div class="faq-answer-inner">
+                <span data-lang-ar>يمكنك التواصل معنا عبر البريد الإلكتروني Romkuzin@gmail.com أو الاتصال على الرقم 504370089-971+ وسيسعد فريقنا بمساعدتك.</span>
+                <span data-lang-en>You can reach us via email at Romkuzin@gmail.com or call +971-504370089, and our team will be happy to assist you.</span>
+            </div>
         </div>
     </div>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>هل يمكنني استرداد مبلغ التعبئة بعد الدفع؟</span>
+            <span>
+                <span data-lang-ar>هل يمكنني استرداد مبلغ التعبئة بعد الدفع؟</span>
+                <span data-lang-en>Can I get a refund after the recharge is completed?</span>
+            </span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
         <div class="faq-answer">
-            <div class="faq-answer-inner">بمجرد إتمام عملية التعبئة بنجاح لا يمكن استرداد المبلغ. في حال وجود مشكلة في العملية يرجى التواصل مع فريق الدعم فوراً لمراجعة حالتك.</div>
+            <div class="faq-answer-inner">
+                <span data-lang-ar>بمجرد إتمام عملية التعبئة بنجاح لا يمكن استرداد المبلغ. في حال وجود مشكلة في العملية يرجى التواصل مع فريق الدعم فوراً لمراجعة حالتك.</span>
+                <span data-lang-en>Once the recharge is successfully completed, the amount cannot be refunded. If there is an issue with the transaction, please contact our support team immediately to review your case.</span>
+            </div>
         </div>
     </div>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>ما هي ساعات عمل خدمة ادستيلر ديجتال؟</span>
+            <span>
+                <span data-lang-ar>ما هي ساعات عمل خدمة ادستيلر ديجتال؟</span>
+                <span data-lang-en>What are AdStiller Digital's operating hours?</span>
+            </span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
         <div class="faq-answer">
-            <div class="faq-answer-inner">خدماتنا الإلكترونية متاحة على مدار الساعة 24/7. أما فريق الدعم فهو متاح خلال ساعات العمل الرسمية من الأحد إلى الخميس من 9 صباحاً حتى 6 مساءً.</div>
+            <div class="faq-answer-inner">
+                <span data-lang-ar>خدماتنا الإلكترونية متاحة على مدار الساعة 24/7. أما فريق الدعم فهو متاح خلال ساعات العمل الرسمية من الأحد إلى الخميس من 9 صباحاً حتى 6 مساءً.</span>
+                <span data-lang-en>Our online services are available 24/7. Our support team is available during official working hours from Sunday to Thursday, 9:00 AM to 6:00 PM.</span>
+            </div>
         </div>
     </div>
 </section>
 
 <!-- Legal Pages -->
 <section class="legal-section" id="legal">
-    <h2 class="section-title">الصفحات القانونية</h2>
+    <h2 class="section-title">
+        <span data-lang-ar>الصفحات القانونية</span>
+        <span data-lang-en>Legal Pages</span>
+    </h2>
     <br>
     <div class="legal-links">
         <a href="#" class="legal-link">
             <svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm-1 7V3.5L18.5 9H13zM6 20V4h5v5c0 .55.45 1 1 1h5v10H6z"/></svg>
-            الشروط والأحكام
+            <span data-lang-ar>الشروط والأحكام</span>
+            <span data-lang-en>Terms & Conditions</span>
         </a>
         <a href="#" class="legal-link">
             <svg viewBox="0 0 24 24"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zM9 8V6c0-1.66 1.34-3 3-3s3 1.34 3 3v2H9z"/></svg>
-            سياسة الخصوصية
+            <span data-lang-ar>سياسة الخصوصية</span>
+            <span data-lang-en>Privacy Policy</span>
         </a>
         <a href="#" class="legal-link">
             <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
-            سياسة الاسترداد
+            <span data-lang-ar>سياسة الاسترداد</span>
+            <span data-lang-en>Refund Policy</span>
         </a>
         <a href="#" class="legal-link">
             <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
-            إخلاء المسؤولية
+            <span data-lang-ar>إخلاء المسؤولية</span>
+            <span data-lang-en>Disclaimer</span>
         </a>
         <a href="#" class="legal-link">
             <svg viewBox="0 0 24 24"><path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58a.49.49 0 00.12-.61l-1.92-3.32a.49.49 0 00-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.484.484 0 00-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.07.62-.07.94s.02.64.07.94l-2.03 1.58a.49.49 0 00-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/></svg>
-            سياسة ملفات تعريف الارتباط
+            <span data-lang-ar>سياسة ملفات تعريف الارتباط</span>
+            <span data-lang-en>Cookie Policy</span>
         </a>
     </div>
 </section>
@@ -701,25 +846,38 @@
 <footer class="footer" id="contact">
     <div class="footer-content">
         <div class="footer-col">
-            <h3>معلومات الشركة</h3>
+            <h3>
+                <span data-lang-ar>معلومات الشركة</span>
+                <span data-lang-en>Company Information</span>
+            </h3>
             <div class="footer-info-item">
                 <svg viewBox="0 0 24 24"><path d="M12 7V3H2v18h20V7H12zM6 19H4v-2h2v2zm0-4H4v-2h2v2zm0-4H4V9h2v2zm0-4H4V5h2v2zm4 12H8v-2h2v2zm0-4H8v-2h2v2zm0-4H8V9h2v2zm0-4H8V5h2v2zm10 12h-8v-2h2v-2h-2v-2h2v-2h-2V9h8v10zm-2-8h-2v2h2v-2zm0 4h-2v2h2v-2z"/></svg>
                 <div>
-                    <strong>ادستيلر ديجتال للتسويق وتقنية المعلومات ش.ذ.م.م</strong>
+                    <strong data-lang-ar>ادستيلر ديجتال للتسويق وتقنية المعلومات ش.ذ.م.م</strong>
+                    <strong data-lang-en>AdStiller Digital for Marketing & IT - L.L.C</strong>
                 </div>
             </div>
             <div class="footer-info-item">
                 <svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm-1 7V3.5L18.5 9H13z"/></svg>
-                <div>رقم الرخصة: 1075853</div>
+                <div>
+                    <span data-lang-ar>رقم الرخصة: 1075853</span>
+                    <span data-lang-en>License No: 1075853</span>
+                </div>
             </div>
             <div class="footer-info-item">
                 <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-                <div>مكتب رقم 18/430، ملك احمد قاسم درويش فخرو - الخبيصي، دبي</div>
+                <div>
+                    <span data-lang-ar>مكتب رقم 18/430، ملك احمد قاسم درويش فخرو - الخبيصي، دبي</span>
+                    <span data-lang-en>Office 18/430, Ahmed Qasim Darwish Fakhro Building - Al Khabaisi, Dubai</span>
+                </div>
             </div>
         </div>
 
         <div class="footer-col">
-            <h3>تواصل معنا</h3>
+            <h3>
+                <span data-lang-ar>تواصل معنا</span>
+                <span data-lang-en>Contact Us</span>
+            </h3>
             <div class="footer-info-item">
                 <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
                 <div><a href="mailto:Romkuzin@gmail.com">Romkuzin@gmail.com</a></div>
@@ -730,23 +888,32 @@
             </div>
             <div class="footer-info-item">
                 <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0-6c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2zm0 7c-2.67 0-8 1.34-8 4v3h16v-3c0-2.66-5.33-4-8-4z"/></svg>
-                <div>المدير: رومان كوزين</div>
+                <div>
+                    <span data-lang-ar>المدير: رومان كوزين</span>
+                    <span data-lang-en>Manager: Roman Kuzin</span>
+                </div>
             </div>
         </div>
 
         <div class="footer-col">
-            <h3>روابط سريعة</h3>
+            <h3>
+                <span data-lang-ar>روابط سريعة</span>
+                <span data-lang-en>Quick Links</span>
+            </h3>
             <ul>
-                <li><a href="#services">الخدمات</a></li>
-                <li><a href="#about">من نحن</a></li>
-                <li><a href="#faq">الأسئلة الشائعة</a></li>
-                <li><a href="#legal">الصفحات القانونية</a></li>
+                <li><a href="#services"><span data-lang-ar>الخدمات</span><span data-lang-en>Services</span></a></li>
+                <li><a href="#about"><span data-lang-ar>من نحن</span><span data-lang-en>About Us</span></a></li>
+                <li><a href="#faq"><span data-lang-ar>الأسئلة الشائعة</span><span data-lang-en>FAQ</span></a></li>
+                <li><a href="#legal"><span data-lang-ar>الصفحات القانونية</span><span data-lang-en>Legal Pages</span></a></li>
             </ul>
         </div>
     </div>
 
     <div class="footer-bottom">
-        <p>&copy; 2024 ادستيلر ديجتال للتسويق وتقنية المعلومات ش.ذ.م.م - جميع الحقوق محفوظة</p>
+        <p>
+            <span data-lang-ar>&copy; 2024 ادستيلر ديجتال للتسويق وتقنية المعلومات ش.ذ.م.م - جميع الحقوق محفوظة</span>
+            <span data-lang-en>&copy; 2024 AdStiller Digital for Marketing & IT L.L.C - All Rights Reserved</span>
+        </p>
     </div>
 </footer>
 
@@ -795,20 +962,20 @@
 
     // Language Toggle
     const langToggle = document.getElementById('langToggle');
-    let isArabic = true;
 
     langToggle.addEventListener('click', () => {
-        if (isArabic) {
-            document.documentElement.setAttribute('dir', 'ltr');
-            document.documentElement.setAttribute('lang', 'en');
-            langToggle.textContent = 'AR';
-            isArabic = false;
+        const html = document.documentElement;
+        if (html.getAttribute('dir') === 'rtl') {
+            html.setAttribute('dir', 'ltr');
+            html.setAttribute('lang', 'en');
         } else {
-            document.documentElement.setAttribute('dir', 'rtl');
-            document.documentElement.setAttribute('lang', 'ar');
-            langToggle.innerHTML = '<svg viewBox="0 0 24 24" style="width:20px;height:20px;fill:currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg> EN';
-            isArabic = true;
+            html.setAttribute('dir', 'rtl');
+            html.setAttribute('lang', 'ar');
         }
+        document.querySelectorAll('.faq-item').forEach(i => {
+            i.classList.remove('active');
+            i.querySelector('.faq-answer').style.maxHeight = null;
+        });
     });
 
     // Smooth scroll
