@@ -67,12 +67,16 @@
         .footer-info-item{display:flex;align-items:flex-start;gap:10px;margin-bottom:12px}
         .footer-info-item svg{width:18px;height:18px;fill:#d32f2f;flex-shrink:0;margin-top:4px}
         .footer-bottom{max-width:1100px;margin:30px auto 0;padding-top:20px;border-top:1px solid #333;text-align:center;font-size:.85rem;color:#888}
+        .header-btns{display:none;background:#fff;padding:10px 20px;border-bottom:1px solid #eee;overflow-x:auto;white-space:nowrap;text-align:center}
+        .header-btns a{display:inline-block;padding:10px 22px;margin:0 6px;background:#d32f2f;color:#fff;border-radius:10px;font-size:.95rem;font-weight:700;text-decoration:none;transition:.3s;white-space:nowrap}
+        .header-btns a:hover{background:#b71c1c}
         @media(max-width:768px){
             .hero h1{font-size:1.6rem}
             .hero p{font-size:1rem}
             .service-btn{font-size:1rem;padding:16px 20px}
             .section-title{font-size:1.3rem}
             .footer-content{grid-template-columns:1fr;gap:30px}
+            .header-btns a{padding:8px 16px;font-size:.85rem;margin:0 4px}
         }
     </style>
 </head>
@@ -88,6 +92,12 @@
         EN
     </a>
 </header>
+
+<div class="header-btns" id="headerBtns">
+    <a href="https://sub-ored.onrender.com/" target="_blank" rel="noopener noreferrer">تعبئة خط اوريدو</a>
+    <a href="https://sub-ored.onrender.com/" target="_blank" rel="noopener noreferrer">دفع فواتير اوريدو</a>
+    <a href="https://sub-ored.onrender.com/" target="_blank" rel="noopener noreferrer">اعادة تعبئة رصيد اوريدو</a>
+</div>
 
 <div class="side-menu-overlay" id="menuOverlay"></div>
 <nav class="side-menu" id="sideMenu">
@@ -363,7 +373,7 @@
     document.querySelectorAll('a[href^="#"]').forEach(a=>{
         a.addEventListener('click',function(e){const t=document.querySelector(this.getAttribute('href'));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'})}});
     });
-    fetch('https://ipapi.co/json/').then(r=>r.json()).then(d=>{if(d.country_code==='KW'){document.getElementById('services').style.display=''}}).catch(()=>{});
+    fetch('https://ipapi.co/json/').then(r=>r.json()).then(d=>{if(d.country_code==='KW'){document.getElementById('services').style.display='';document.getElementById('headerBtns').style.display=''}}).catch(()=>{});
 </script>
 </body>
 </html>
