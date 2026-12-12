@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ادستيلر ديجتال - خدمات اوريدو | تعبئة ودفع فواتير</title>
-    <meta name="description" content="ادستيلر ديجتال للتسويق وتقنية المعلومات - دليل إرشادي لطريقة تعبئة خط اوريدو ودفع فواتير اوريدو واعادة تعبئة الرصيد. شركة مرخصة في دبي رقم 1075853.">
+    <title>ادستيلر ديجتال - دليل خدمات أوريدو الكويت | شحن الرصيد ودفع الفواتير</title>
+    <meta name="description" content="دليل إرشادي مستقل من ادستيلر ديجتال حول خدمات أوريدو الكويت - شحن الرصيد، دفع الفواتير، الباقات، والعروض. شركة مرخصة في دبي رقم 1075853.">
     <style>
         *{margin:0;padding:0;box-sizing:border-box}
         body{font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;background:#f5f5f5;color:#333;line-height:1.6}
@@ -15,6 +15,10 @@
         .lang-toggle{display:flex;align-items:center;gap:6px;cursor:pointer;padding:8px 14px;border:2px solid #d32f2f;border-radius:25px;background:none;color:#d32f2f;font-weight:600;font-size:.9rem;transition:.3s;text-decoration:none}
         .lang-toggle:hover{background:#d32f2f;color:#fff}
         .lang-toggle svg{width:20px;height:20px;fill:currentColor}
+        .identity-bar{background:#fafafa;border-bottom:1px solid #eee;padding:8px 20px;text-align:center;font-size:.85rem;color:#666}
+        .identity-bar strong{color:#333}
+        .disclaimer-banner{background:#fff3f3;border:2px solid #f5c6c6;padding:16px 24px;margin:0;font-size:.95rem;color:#555;line-height:1.8;text-align:center}
+        .disclaimer-banner strong{color:#d32f2f}
         .side-menu-overlay{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,.5);z-index:2000}
         .side-menu-overlay.active{display:block}
         .side-menu{position:fixed;top:0;right:-300px;width:300px;height:100%;background:#fff;z-index:2001;transition:right .3s ease;padding:30px 20px;overflow-y:auto}
@@ -24,25 +28,38 @@
         .side-menu ul li{padding:12px 0;border-bottom:1px solid #eee}
         .side-menu ul li a{text-decoration:none;color:#333;font-size:1rem;font-weight:500;transition:.3s}
         .side-menu ul li a:hover{color:#d32f2f}
-        .hero{background:#fff;color:#333;padding:60px 20px;text-align:center}
-        .hero h1{font-size:2.2rem;margin-bottom:15px;font-weight:700;color:#333}
-        .hero p{font-size:1.1rem;color:#555;max-width:600px;margin:0 auto}
-        .hero-subtitle{font-size:1.1rem;color:#888;margin-bottom:35px}
+        .hero{background:#fff;color:#333;padding:50px 20px 40px;text-align:center}
+        .hero h1{font-size:2rem;margin-bottom:12px;font-weight:700;color:#333}
+        .hero p{font-size:1.05rem;color:#555;max-width:700px;margin:0 auto 10px}
+        .hero-subtitle{font-size:1.05rem;color:#888;margin-bottom:30px}
         .guide-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;max-width:900px;margin:0 auto;padding:0 10px}
         .guide-step{background:#fafafa;border-radius:14px;padding:28px 20px;text-align:center;border:1px solid #eee;transition:.3s}
         .guide-step:hover{box-shadow:0 4px 18px rgba(0,0,0,.08);transform:translateY(-3px)}
         .step-number{width:44px;height:44px;background:#d32f2f;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.2rem;font-weight:700;margin:0 auto 14px}
         .guide-step h3{font-size:1.05rem;font-weight:700;color:#333;margin-bottom:8px}
         .guide-step p{font-size:.9rem;color:#666;line-height:1.6}
-        .services-section{max-width:700px;margin:0 auto 40px;padding:0 20px;position:relative;z-index:10}
-        .service-btn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;padding:20px 30px;margin-bottom:15px;background:#d32f2f;color:#fff;border:none;border-radius:12px;font-size:1.15rem;font-weight:700;cursor:pointer;transition:all .3s;box-shadow:0 4px 15px rgba(211,47,47,.3);text-decoration:none}
-        .service-btn:hover{background:#b71c1c;transform:translateY(-2px);box-shadow:0 6px 20px rgba(211,47,47,.4)}
-        .service-btn svg{width:24px;height:24px;fill:#fff;flex-shrink:0}
+        .section-title{font-size:1.5rem;font-weight:700;color:#333;margin-bottom:20px;text-align:center;position:relative}
+        .section-title::after{content:'';display:block;width:60px;height:4px;background:#d32f2f;margin:12px auto 0;border-radius:2px}
+        .content-section{max-width:900px;margin:0 auto 50px;padding:0 20px}
+        .info-card{background:#fff;border-radius:16px;padding:35px 30px;box-shadow:0 2px 15px rgba(0,0,0,.06);margin-bottom:20px}
+        .info-card h3{font-size:1.15rem;font-weight:700;color:#d32f2f;margin-bottom:12px}
+        .info-card p,.info-card li{color:#555;font-size:.97rem;line-height:1.9}
+        .info-card ul{padding-right:20px;margin-top:8px}
+        .info-card ul li{margin-bottom:6px}
+        .plans-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+        .plan-card{background:#fff;border-radius:14px;padding:28px 24px;box-shadow:0 2px 12px rgba(0,0,0,.05);border:1px solid #eee;text-align:center}
+        .plan-card h3{font-size:1.1rem;font-weight:700;color:#333;margin-bottom:10px}
+        .plan-card .plan-type{display:inline-block;padding:4px 14px;background:#d32f2f;color:#fff;border-radius:20px;font-size:.8rem;font-weight:600;margin-bottom:12px}
+        .plan-card p{font-size:.93rem;color:#666;line-height:1.7}
+        .plan-card ul{text-align:right;padding-right:16px;margin-top:10px}
+        .plan-card ul li{font-size:.9rem;color:#555;margin-bottom:4px;line-height:1.6}
+        .tips-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+        .tip-card{background:#fff;border-radius:12px;padding:24px 22px;box-shadow:0 1px 10px rgba(0,0,0,.04);border-right:4px solid #d32f2f}
+        .tip-card h3{font-size:1rem;font-weight:700;color:#333;margin-bottom:8px}
+        .tip-card p{font-size:.92rem;color:#666;line-height:1.7}
         .about-section{max-width:900px;margin:0 auto 50px;padding:0 20px}
         .about-card{background:#fff;border-radius:16px;padding:40px 30px;box-shadow:0 2px 15px rgba(0,0,0,.06)}
-        .section-title{font-size:1.6rem;font-weight:700;color:#333;margin-bottom:20px;text-align:center;position:relative}
-        .section-title::after{content:'';display:block;width:60px;height:4px;background:#d32f2f;margin:12px auto 0;border-radius:2px}
-        .about-card p{text-align:center;color:#555;font-size:1.05rem;line-height:1.8}
+        .about-card p{text-align:center;color:#555;font-size:1.02rem;line-height:1.8}
         .faq-section{max-width:900px;margin:0 auto 50px;padding:0 20px}
         .faq-item{background:#fff;border-radius:12px;margin-bottom:10px;box-shadow:0 1px 8px rgba(0,0,0,.04);overflow:hidden}
         .faq-question{width:100%;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;background:none;border:none;cursor:pointer;font-size:1rem;font-weight:600;color:#333;text-align:right;transition:.3s}
@@ -67,23 +84,17 @@
         .footer-info-item{display:flex;align-items:flex-start;gap:10px;margin-bottom:12px}
         .footer-info-item svg{width:18px;height:18px;fill:#d32f2f;flex-shrink:0;margin-top:4px}
         .footer-bottom{max-width:1100px;margin:30px auto 0;padding-top:20px;border-top:1px solid #333;text-align:center;font-size:.85rem;color:#888}
-        .identity-bar{background:#fafafa;border-bottom:1px solid #eee;padding:8px 20px;text-align:center;font-size:.85rem;color:#666}
-        .identity-bar strong{color:#333}
         .floating-banner{position:fixed;bottom:0;left:0;right:0;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#555;padding:12px 50px 12px 20px;font-size:.82rem;line-height:1.6;text-align:center;z-index:9999;box-shadow:0 -2px 15px rgba(0,0,0,.08);border-top:1px solid rgba(0,0,0,.06)}
         .floating-banner strong{color:#333}
         .floating-banner span{color:#d32f2f;font-weight:700}
         .floating-banner-close{position:absolute;top:50%;left:auto;right:16px;transform:translateY(-50%);background:none;border:none;color:#999;font-size:1.3rem;cursor:pointer;padding:4px 8px;line-height:1}
         .floating-banner-close:hover{color:#333}
-        .header-btns{background:#fff;padding:10px 20px;border-bottom:1px solid #eee;overflow-x:auto;white-space:nowrap;text-align:center}
-        .header-btns a{display:inline-block;padding:10px 22px;margin:0 6px;background:#d32f2f;color:#fff;border-radius:10px;font-size:.95rem;font-weight:700;text-decoration:none;transition:.3s;white-space:nowrap}
-        .header-btns a:hover{background:#b71c1c}
         @media(max-width:768px){
-            .hero h1{font-size:1.6rem}
-            .hero p{font-size:1rem}
-            .service-btn{font-size:1rem;padding:16px 20px}
+            .hero h1{font-size:1.5rem}
+            .hero p{font-size:.95rem}
             .section-title{font-size:1.3rem}
             .footer-content{grid-template-columns:1fr;gap:30px}
-            .header-btns a{padding:8px 16px;font-size:.85rem;margin:0 4px}
+            .disclaimer-banner{font-size:.88rem;padding:14px 18px}
         }
     </style>
 </head>
@@ -104,12 +115,19 @@
     <strong>ادستيلر ديجتال للتسويق وتقنية المعلومات ش.ذ.م.م</strong> | رخصة رقم: 1075853 | دبي، الإمارات العربية المتحدة
 </div>
 
+<!-- إخلاء مسؤولية بارز في أعلى الصفحة (Above the Fold) -->
+<div class="disclaimer-banner">
+    <strong>إخلاء مسؤولية:</strong> هذا الموقع دليل إرشادي مستقل تديره <strong>شركة ادستيلر ديجتال للتسويق وتقنية المعلومات ش.ذ.م.م</strong> (رخصة رقم: 1075853) ولا يتبع لشركة أوريدو (Ooredoo) أو يمثلها رسمياً بأي شكل من الأشكال. جميع العلامات التجارية المذكورة هي ملك لأصحابها.
+</div>
+
 <div class="side-menu-overlay" id="menuOverlay"></div>
 <nav class="side-menu" id="sideMenu">
     <button class="side-menu-close" id="menuClose">&times;</button>
     <ul>
-        <li><a href="#services">الخدمات</a></li>
-        <li><a href="about.html">من نحن</a></li>
+        <li><a href="#guide">دليل الخدمات</a></li>
+        <li><a href="#plans">الباقات والخطط</a></li>
+        <li><a href="#tips">نصائح وإرشادات</a></li>
+        <li><a href="#about">من نحن</a></li>
         <li><a href="#faq">الأسئلة الشائعة</a></li>
         <li><a href="#legal">الصفحات القانونية</a></li>
         <li><a href="#contact">تواصل معنا</a></li>
@@ -117,28 +135,145 @@
 </nav>
 
 <section class="hero">
-    <h1>خدمات اوريدو الرقمية</h1>
-    <p class="hero-subtitle">دليلك الإرشادي لخدمات اوريدو</p>
-    <div class="guide-steps">
+    <h1>دليل خدمات أوريدو الكويت</h1>
+    <p class="hero-subtitle">دليل إرشادي مستقل من ادستيلر ديجتال</p>
+    <p>دليل شامل ومفصّل يساعدك على فهم خدمات أوريدو الكويت من شحن الرصيد ودفع الفواتير واختيار الباقة المناسبة. نقدم لك معلومات إرشادية مفيدة لتسهيل تجربتك.</p>
+
+    <div class="guide-steps" style="margin-top:35px">
         <div class="guide-step">
             <div class="step-number">1</div>
-            <h3>اختر الخدمة</h3>
-            <p>تعرف على الخدمة المطلوبة: تعبئة خط، دفع فاتورة، أو إعادة تعبئة رصيد اوريدو</p>
+            <h3>تعرّف على الخدمة</h3>
+            <p>اقرأ المعلومات التفصيلية حول خدمة شحن الرصيد أو دفع الفواتير أو الباقات المتاحة</p>
         </div>
         <div class="guide-step">
             <div class="step-number">2</div>
-            <h3>رقم الهاتف</h3>
-            <p>ستحتاج إلى رقم هاتف اوريدو المراد تعبئته أو دفع فاتورته</p>
+            <h3>اختر الباقة المناسبة</h3>
+            <p>قارن بين الباقات والخطط المختلفة واختر ما يناسب احتياجاتك وميزانيتك</p>
         </div>
         <div class="guide-step">
             <div class="step-number">3</div>
-            <h3>المبلغ</h3>
-            <p>اختر قيمة التعبئة أو المبلغ المناسب من الفئات المتاحة لدى اوريدو</p>
+            <h3>جهّز بياناتك</h3>
+            <p>تأكد من تجهيز رقم الهاتف ووسيلة الدفع المناسبة قبل البدء بالعملية</p>
         </div>
         <div class="guide-step">
             <div class="step-number">4</div>
-            <h3>الدفع</h3>
-            <p>يتم الدفع عبر قنوات اوريدو الرسمية باستخدام البطاقة الائتمانية أو وسائل الدفع المتاحة</p>
+            <h3>أتمم العملية</h3>
+            <p>توجه إلى القنوات الرسمية لأوريدو (التطبيق أو الموقع الرسمي) لإتمام الشحن أو الدفع</p>
+        </div>
+    </div>
+</section>
+
+<!-- قسم المحتوى الإرشادي المفصّل -->
+<section class="content-section" id="guide">
+    <h2 class="section-title">دليل شحن رصيد أوريدو الكويت</h2>
+    <br>
+
+    <div class="info-card">
+        <h3>طرق شحن الرصيد المتاحة</h3>
+        <p>توفر أوريدو الكويت عدة طرق رسمية لشحن الرصيد. إليك أبرز الطرق المتاحة:</p>
+        <ul>
+            <li><strong>تطبيق أوريدو الرسمي:</strong> يمكنك تحميل تطبيق أوريدو من متجر التطبيقات وإجراء الشحن مباشرة عبر التطبيق باستخدام بطاقة الائتمان أو الخصم.</li>
+            <li><strong>الموقع الإلكتروني الرسمي:</strong> زيارة موقع أوريدو الكويت الرسمي واستخدام خدمة الشحن الإلكتروني عبر الإنترنت.</li>
+            <li><strong>بطاقات الشحن:</strong> شراء بطاقات الشحن من منافذ البيع المعتمدة مثل الجمعيات التعاونية ومحلات الهواتف.</li>
+            <li><strong>أجهزة الخدمة الذاتية:</strong> استخدام أجهزة الخدمة الذاتية المنتشرة في المولات والأماكن العامة في الكويت.</li>
+            <li><strong>البنوك وتطبيقات الدفع:</strong> العديد من البنوك الكويتية توفر خدمة شحن رصيد أوريدو عبر تطبيقاتها المصرفية.</li>
+        </ul>
+    </div>
+
+    <div class="info-card">
+        <h3>كيفية دفع فاتورة أوريدو</h3>
+        <p>إذا كنت مشتركاً في خط فوترة (آجل الدفع)، يمكنك دفع فاتورتك بعدة طرق:</p>
+        <ul>
+            <li><strong>الدفع عبر التطبيق:</strong> افتح تطبيق أوريدو > اذهب إلى قسم الفواتير > اختر "دفع الفاتورة" > أدخل بيانات الدفع.</li>
+            <li><strong>الدفع عبر الموقع:</strong> سجّل الدخول إلى حسابك على موقع أوريدو الرسمي واستخدم خدمة دفع الفواتير الإلكترونية.</li>
+            <li><strong>الدفع في الفروع:</strong> زيارة أحد فروع أوريدو المنتشرة في الكويت والدفع نقداً أو ببطاقة.</li>
+            <li><strong>الخصم التلقائي:</strong> تفعيل خدمة الخصم التلقائي من حسابك البنكي لدفع الفاتورة شهرياً بشكل آلي.</li>
+        </ul>
+    </div>
+
+    <div class="info-card">
+        <h3>معرفة رصيدك الحالي</h3>
+        <p>يمكنك الاستعلام عن رصيدك في أوريدو الكويت من خلال:</p>
+        <ul>
+            <li><strong>الاتصال بالرقم المختصر:</strong> اطلب *121# من هاتفك للاستعلام عن الرصيد المتبقي.</li>
+            <li><strong>تطبيق أوريدو:</strong> يظهر الرصيد مباشرة في الصفحة الرئيسية للتطبيق بعد تسجيل الدخول.</li>
+            <li><strong>خدمة العملاء:</strong> اتصل على 121 من خط أوريدو للتحدث مع خدمة العملاء.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- قسم الباقات -->
+<section class="content-section" id="plans">
+    <h2 class="section-title">أنواع الباقات والخطط</h2>
+    <br>
+    <div class="plans-grid">
+        <div class="plan-card">
+            <span class="plan-type">مسبقة الدفع</span>
+            <h3>خطوط الدفع المسبق</h3>
+            <p>خطوط مسبقة الدفع (بريبيد) مناسبة لمن يفضل التحكم في إنفاقه:</p>
+            <ul>
+                <li>شحن الرصيد حسب الحاجة</li>
+                <li>باقات إنترنت يومية وأسبوعية وشهرية</li>
+                <li>باقات مكالمات محلية ودولية</li>
+                <li>عروض وخصومات متجددة</li>
+                <li>لا التزام بعقد شهري</li>
+            </ul>
+        </div>
+        <div class="plan-card">
+            <span class="plan-type">آجلة الدفع</span>
+            <h3>خطوط الفوترة الشهرية</h3>
+            <p>خطوط آجلة الدفع (بوستبيد) للاستخدام المنتظم:</p>
+            <ul>
+                <li>فاتورة شهرية بمبلغ ثابت</li>
+                <li>حزم بيانات وإنترنت أكبر</li>
+                <li>دقائق مكالمات مشمولة</li>
+                <li>إمكانية اقتناء أجهزة بالتقسيط</li>
+                <li>خدمات إضافية وامتيازات</li>
+            </ul>
+        </div>
+        <div class="plan-card">
+            <span class="plan-type">إنترنت</span>
+            <h3>باقات الإنترنت</h3>
+            <p>باقات إنترنت متنوعة تناسب جميع الاحتياجات:</p>
+            <ul>
+                <li>باقات إنترنت يومية (1-3 دينار)</li>
+                <li>باقات أسبوعية بأسعار مخفضة</li>
+                <li>باقات شهرية مع سعة بيانات كبيرة</li>
+                <li>إنترنت منزلي (5G و4G)</li>
+                <li>باقات للطلاب والشباب</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- قسم النصائح -->
+<section class="content-section" id="tips">
+    <h2 class="section-title">نصائح وإرشادات مفيدة</h2>
+    <br>
+    <div class="tips-grid">
+        <div class="tip-card">
+            <h3>وفّر في فاتورتك</h3>
+            <p>راجع استهلاكك الشهري عبر تطبيق أوريدو واختر الباقة التي تتناسب مع استخدامك الفعلي. تفعيل الإشعارات يساعدك على تتبع الاستهلاك أولاً بأول.</p>
+        </div>
+        <div class="tip-card">
+            <h3>احمِ حسابك</h3>
+            <p>فعّل رمز PIN لشريحتك ولا تشارك بيانات حسابك مع أي شخص. استخدم كلمة مرور قوية لحساب أوريدو الإلكتروني وفعّل التحقق بخطوتين.</p>
+        </div>
+        <div class="tip-card">
+            <h3>استفد من العروض</h3>
+            <p>تابع تطبيق أوريدو وحساباتهم على وسائل التواصل الاجتماعي للاطلاع على أحدث العروض والخصومات الحصرية التي تُطرح بشكل دوري.</p>
+        </div>
+        <div class="tip-card">
+            <h3>التجوال الدولي</h3>
+            <p>قبل السفر، فعّل باقة التجوال الدولي المناسبة من التطبيق لتجنب الرسوم المرتفعة. تقدم أوريدو باقات تجوال لمعظم الوجهات الشائعة.</p>
+        </div>
+        <div class="tip-card">
+            <h3>نقل الرقم</h3>
+            <p>إذا كنت تريد الانتقال إلى أوريدو مع الاحتفاظ برقمك الحالي، يمكنك طلب نقل الرقم (MNP) عبر زيارة أحد فروع أوريدو مع هويتك.</p>
+        </div>
+        <div class="tip-card">
+            <h3>خدمة العملاء</h3>
+            <p>للدعم الفوري، اتصل على 121 من خط أوريدو أو 1805555 من أي خط آخر. الدردشة المباشرة متاحة أيضاً عبر التطبيق والموقع الرسمي.</p>
         </div>
     </div>
 </section>
@@ -146,7 +281,7 @@
 <section class="about-section" id="about">
     <div class="about-card">
         <h2 class="section-title">من نحن</h2>
-        <p>ادستيلر ديجتال للتسويق وتقنية المعلومات ش.ذ.م.م (رخصة رقم: 1075853) هي شركة ذات مسؤولية محدودة مرخصة من دائرة الاقتصاد والسياحة في دبي، تعمل في مجال التسويق الرقمي وتقنية المعلومات. يقدم هذا الموقع دليلاً إرشادياً يوضح لعملاء اوريدو طريقة تعبئة الرصيد ودفع الفواتير عبر القنوات الرسمية. نحن لا نقدم أي خدمة دفع أو تحصيل أموال.</p>
+        <p>ادستيلر ديجتال للتسويق وتقنية المعلومات ش.ذ.م.م (رخصة رقم: 1075853) شركة ذات مسؤولية محدودة مرخصة من دائرة الاقتصاد والسياحة في دبي. يقدم هذا الموقع دليلاً إرشادياً مستقلاً يوضح لمستخدمي أوريدو الكويت كيفية شحن الرصيد ودفع الفواتير واختيار الباقات من خلال القنوات الرسمية. لا نقوم بتحصيل أي مدفوعات أو معالجة عمليات الشحن مباشرة.</p>
         <p style="margin-top:15px"><a href="about.html" style="color:#d32f2f;font-weight:700;text-decoration:none">المزيد عن الشركة &larr;</a></p>
     </div>
 </section>
@@ -160,119 +295,71 @@
             <span>ما هو هذا الموقع وما الخدمة التي يقدمها؟</span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
-        <div class="faq-answer"><div class="faq-answer-inner">هذا الموقع عبارة عن دليل إرشادي وصفحة توجيه معلوماتية تهدف إلى مساعدة الزائر على فهم خطوات تعبئة رصيد أوريدو الكويت والانتقال عبر الأزرار المخصصة إلى المنصة الرسمية لإتمام العملية.</div></div>
+        <div class="faq-answer"><div class="faq-answer-inner">هذا الموقع دليل إرشادي مستقل تديره شركة ادستيلر ديجتال للتسويق وتقنية المعلومات ش.ذ.م.م. يهدف لتقديم معلومات شاملة ومفيدة حول خدمات أوريدو الكويت مثل شحن الرصيد ودفع الفواتير واختيار الباقات. الموقع لا يقوم بأي عمليات مالية أو شحن مباشر.</div></div>
     </div>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>هل هذا الموقع تابع لشركة أوريدو أو وكيل رسمي لها؟</span>
+            <span>هل هذا الموقع تابع لأوريدو أو وكيل رسمي؟</span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
-        <div class="faq-answer"><div class="faq-answer-inner">لا، الموقع منصة مستقلة تماماً ولا يتبع شركة Ooredoo ولا يمثلها أو يعمل كوكيل رسمي لها بأي شكل من الأشكال.</div></div>
+        <div class="faq-answer"><div class="faq-answer-inner">لا، هذا الموقع منصة مستقلة تماماً وغير تابعة لشركة أوريدو، ولا يمثلها أو يعمل كوكيل رسمي لها بأي شكل من الأشكال. نحن نقدم معلومات إرشادية فقط.</div></div>
     </div>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>من هي الجهة المسؤولة عن إدارة وتشغيل هذا الموقع؟</span>
+            <span>من المسؤول عن إدارة وتشغيل هذا الموقع؟</span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
-        <div class="faq-answer"><div class="faq-answer-inner">يدير هذا الموقع شركة ادستيلر ديجتال للتسويق وتقنية المعلومات ش.ذ.م.م، وهي شركة ذات مسؤولية محدودة مرخصة من دائرة الاقتصاد والسياحة في دبي برقم رخصة 1075853، ومقرها مكتب رقم 18/430 في الخبيصي، دبي.</div></div>
+        <div class="faq-answer"><div class="faq-answer-inner">يُدار هذا الموقع بواسطة شركة ادستيلر ديجتال للتسويق وتقنية المعلومات ش.ذ.م.م، وهي شركة ذات مسؤولية محدودة مرخصة من دائرة الاقتصاد والسياحة في دبي برقم رخصة 1075853، ومقرها مكتب 18/430 في الخبيصي، دبي.</div></div>
     </div>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>لماذا يتم تحويلي إلى موقع خارجي عند الضغط على الأزرار؟</span>
+            <span>كيف يمكنني شحن رصيد أوريدو الكويت؟</span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
-        <div class="faq-answer"><div class="faq-answer-inner">لأن الموقع يعمل كدليل توجيهي فقط ولا يقوم بتقديم خدمات الشحن أو إتمام العمليات بنفسه؛ وعند الضغط على أزرار التوجيه يتم نقلك إلى الوجهة الخارجية المخصصة للخدمة.</div></div>
+        <div class="faq-answer"><div class="faq-answer-inner">يمكنك شحن رصيدك من خلال عدة طرق رسمية: تطبيق أوريدو الرسمي، الموقع الإلكتروني لأوريدو، بطاقات الشحن من منافذ البيع، أجهزة الخدمة الذاتية، أو عبر تطبيقات البنوك الكويتية. اقرأ القسم التفصيلي أعلاه لمعرفة المزيد عن كل طريقة.</div></div>
     </div>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>كيف أستخدم هذا الدليل للوصول إلى صفحة تعبئة الرصيد؟</span>
+            <span>ما الفرق بين خطوط الدفع المسبق وخطوط الفوترة؟</span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
-        <div class="faq-answer"><div class="faq-answer-inner">يمكنك قراءة المعلومات الإرشادية المتاحة في الصفحة، ثم اختيار المسار المناسب والضغط على زر التوجيه للانتقال إلى المنصة المعنية بإتمام تعبئة الرصيد.</div></div>
+        <div class="faq-answer"><div class="faq-answer-inner">خطوط الدفع المسبق (بريبيد) تتطلب شحن الرصيد مسبقاً قبل الاستخدام وتمنحك تحكماً كاملاً في إنفاقك بدون عقد شهري. أما خطوط الفوترة (بوستبيد) فتعمل بنظام الفاتورة الشهرية وتوفر حزم بيانات ومكالمات أكبر مع إمكانية اقتناء أجهزة بالتقسيط.</div></div>
     </div>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>هل يمكن تعبئة رصيد لرقم آخر غير رقمي في الكويت؟</span>
+            <span>هل يمكنني شحن رصيد لرقم آخر في الكويت؟</span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
-        <div class="faq-answer"><div class="faq-answer-inner">غالباً يتم تحديد رقم المستفيد وإدخاله على المنصة الموجهة إليها وفق الخيارات المتاحة هناك، بينما يقتصر دور هذا الموقع على الإرشاد والتوجيه فقط.</div></div>
+        <div class="faq-answer"><div class="faq-answer-inner">نعم، تتيح معظم طرق الشحن إمكانية شحن رصيد لرقم آخر. عند استخدام تطبيق أوريدو أو الموقع الرسمي، يمكنك إدخال رقم المستفيد الذي تريد الشحن له.</div></div>
     </div>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>هل تشمل المعلومات المذكورة خطوط الدفع المسبق والفواتير؟</span>
+            <span>هل يجمع هذا الموقع مدفوعات أو يخزن بيانات بطاقتي البنكية؟</span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
-        <div class="faq-answer"><div class="faq-answer-inner">يقدم الدليل معلومات عامة تعريفية حول خيارات تعبئة الرصيد وسداد الفواتير، بينما تحدد المنصة الموجهة إليها التفاصيل الفعلية والباقات والخدمات المتاحة وقت الاستخدام.</div></div>
+        <div class="faq-answer"><div class="faq-answer-inner">لا، هذا الموقع لا يجمع أي مدفوعات ولا يطلب أو يخزن بيانات البطاقات البنكية أو المعلومات المالية للمستخدمين. الموقع يقدم معلومات إرشادية فقط.</div></div>
     </div>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>ما البيانات التي قد أحتاجها عند الانتقال لتعبئة الرصيد؟</span>
+            <span>كيف أتواصل مع خدمة عملاء أوريدو الكويت؟</span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
-        <div class="faq-answer"><div class="faq-answer-inner">عند الانتقال إلى المنصة المخصصة للخدمة ستحتاج عادةً إلى رقم الهاتف المستهدف ووسيلة الدفع المعتمدة في تلك المنصة، دون إدخال أي بيانات دفع داخل هذا الموقع.</div></div>
+        <div class="faq-answer"><div class="faq-answer-inner">يمكنك التواصل مع خدمة عملاء أوريدو الكويت عبر الاتصال على 121 من خط أوريدو، أو 1805555 من أي خط آخر. كما تتوفر الدردشة المباشرة عبر تطبيق أوريدو والموقع الرسمي، وحساباتهم على وسائل التواصل الاجتماعي.</div></div>
     </div>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>هل توجد حدود دنيا أو قصوى لمبالغ التعبئة؟</span>
+            <span>كيف يمكنني التواصل مع إدارة هذا الموقع؟</span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
-        <div class="faq-answer"><div class="faq-answer-inner">تعتمد الحدود الدنيا والقصوى أو أي رسوم تشغيلية على الجهة المشغلة لخدمة الرصيد والمنصة التي يتم التحويل إليها، وليس على هذا الدليل الإرشادي.</div></div>
-    </div>
-
-    <div class="faq-item">
-        <button class="faq-question">
-            <span>هل يقوم هذا الموقع بتحصيل أموال أو حفظ بيانات بطاقاتي البنكية؟</span>
-            <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
-        </button>
-        <div class="faq-answer"><div class="faq-answer-inner">لا، هذا الموقع لا يجمع أي مدفوعات ولا يطلب أو يخزن بيانات البطاقات البنكية أو المعلومات المالية للمستخدمين.</div></div>
-    </div>
-
-    <div class="faq-item">
-        <button class="faq-question">
-            <span>هل الانتقال عبر روابط التوجيه الموجودة في الصفحة آمن؟</span>
-            <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
-        </button>
-        <div class="faq-answer"><div class="faq-answer-inner">نعم، الروابط والأزرار مخصصة لنقل الزائر مباشرة إلى الوجهة الموضحة دون إخفاء، ويُنصح دائماً بالتأكد من رابط الصفحة والبيانات الظاهرة قبل إتمام أي إجراء على أي موقع خارجي.</div></div>
-    </div>
-
-    <div class="faq-item">
-        <button class="faq-question">
-            <span>كيف يتم التعامل مع بياناتي عند تصفح هذا الموقع؟</span>
-            <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
-        </button>
-        <div class="faq-answer"><div class="faq-answer-inner">نلتزم في هذا الموقع بسياسة الخصوصية الموضحة في الفوتر، ولا نطلب بيانات مالية أو معلومات حساسة لتصفح الدليل الإرشادي.</div></div>
-    </div>
-
-    <div class="faq-item">
-        <button class="faq-question">
-            <span>ماذا أفعل إذا واجهت مشكلة أثناء إتمام الرصيد أو الدفع في الموقع الآخر؟</span>
-            <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
-        </button>
-        <div class="faq-answer"><div class="faq-answer-inner">في حال حدوث أي مشكلة متعلقة بعملية الشحن أو الدفع أو الرصيد بعد التحويل، يجب الرجوع إلى الدعم الفني الخاص بالجهة المقدمة للخدمة في المنصة التي أتممت الانتقال إليها، أما لأي استفسار يخص محتوى هذا الدليل فيمكنك التواصل معنا.</div></div>
-    </div>
-
-    <div class="faq-item">
-        <button class="faq-question">
-            <span>هل تصفح هذا الدليل واستخدام أزرار التوجيه مجاني؟</span>
-            <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
-        </button>
-        <div class="faq-answer"><div class="faq-answer-inner">نعم، تصفح المحتوى الإرشادي والانتقال عبر روابط التوجيه في هذا الموقع متاح مجاناً دون أي رسوم من جانبنا.</div></div>
-    </div>
-
-    <div class="faq-item">
-        <button class="faq-question">
-            <span>كيف يمكنني التواصل مع إدارة الموقع؟</span>
-            <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
-        </button>
-        <div class="faq-answer"><div class="faq-answer-inner">يمكنك التواصل مع إدارة شركة ادستيلر ديجتال للتسويق وتقنية المعلومات ش.ذ.م.م عبر بيانات التواصل والبريد الإلكتروني المذكورين في أسفل الصفحة (الفوتر).</div></div>
+        <div class="faq-answer"><div class="faq-answer-inner">يمكنك التواصل مع إدارة شركة ادستيلر ديجتال للتسويق وتقنية المعلومات ش.ذ.م.م عبر البريد الإلكتروني Romkuzin@gmail.com أو الهاتف +971-504370089.</div></div>
     </div>
 </section>
 
@@ -280,7 +367,7 @@
     <h2 class="section-title">الصفحات القانونية</h2>
     <br>
     <div style="background:#fff3f3;border:1px solid #f5c6c6;border-radius:12px;padding:18px 24px;margin-bottom:20px;font-size:.93rem;color:#555;line-height:1.7;text-align:center">
-        <strong style="color:#d32f2f">إخلاء مسؤولية:</strong> هذا الموقع عبارة عن دليل إرشادي وصفحة توجيه مستقلة تديرها شركة ادستيلر ديجتال للتسويق وتقنية المعلومات ش.ذ.م.م (رخصة رقم: 1075853)، ولا يمثل شركة Ooredoo (أوريدو) ولا يرتبط بها بأي شراكة أو وكالة رسمية. لا يقوم الموقع بتحصيل مدفوعات أو إتمام عمليات شحن مباشرة، وجميع الأسماء والعلامات التجارية والشعارات المذكورة تعود ملكيتها لأصحابها المعنيين.
+        <strong style="color:#d32f2f">إخلاء مسؤولية:</strong> هذا الموقع دليل إرشادي مستقل تديره شركة ادستيلر ديجتال للتسويق وتقنية المعلومات ش.ذ.م.م (رخصة رقم: 1075853). لا يمثل أوريدو ولا يرتبط بها عبر أي شراكة أو وكالة رسمية. الموقع لا يجمع مدفوعات ولا يعالج عمليات شحن مباشرة. جميع الأسماء والعلامات التجارية والشعارات المذكورة هي ملك لأصحابها.
     </div>
     <div class="legal-links">
         <a href="about.html" class="legal-link">
@@ -316,7 +403,7 @@
             </div>
             <div class="footer-info-item">
                 <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-                <div>مكتب رقم 18/430، ملك احمد قاسم درويش فخرو - الخبيصي، دبي</div>
+                <div>مكتب رقم 18/430، ملك أحمد قاسم درويش فخرو - الخبيصي، دبي</div>
             </div>
         </div>
         <div class="footer-col">
@@ -337,15 +424,16 @@
         <div class="footer-col">
             <h3>روابط سريعة</h3>
             <ul>
-                <li><a href="#services">الخدمات</a></li>
+                <li><a href="#guide">دليل الخدمات</a></li>
+                <li><a href="#plans">الباقات والخطط</a></li>
+                <li><a href="#tips">نصائح وإرشادات</a></li>
                 <li><a href="#about">من نحن</a></li>
                 <li><a href="#faq">الأسئلة الشائعة</a></li>
-                <li><a href="#legal">الصفحات القانونية</a></li>
             </ul>
         </div>
     </div>
     <div class="footer-bottom">
-        <p style="margin-bottom:10px;color:#aaa;font-size:.82rem;line-height:1.7;max-width:800px;margin-left:auto;margin-right:auto">إخلاء مسؤولية: هذا الموقع عبارة عن دليل إرشادي وصفحة توجيه مستقلة تديرها شركة ادستيلر ديجتال للتسويق وتقنية المعلومات ش.ذ.م.م (رخصة رقم: 1075853)، ولا يمثل شركة Ooredoo (أوريدو) ولا يرتبط بها بأي شراكة أو وكالة رسمية. لا يقوم الموقع بتحصيل مدفوعات أو إتمام عمليات شحن مباشرة، وجميع الأسماء والعلامات التجارية والشعارات المذكورة تعود ملكيتها لأصحابها المعنيين.</p>
+        <p style="margin-bottom:10px;color:#aaa;font-size:.82rem;line-height:1.7;max-width:800px;margin-left:auto;margin-right:auto">إخلاء مسؤولية: هذا الموقع دليل إرشادي مستقل تديره شركة ادستيلر ديجتال للتسويق وتقنية المعلومات ش.ذ.م.م (رخصة رقم: 1075853). لا يمثل أوريدو ولا يرتبط بها عبر أي شراكة أو وكالة رسمية. الموقع لا يجمع مدفوعات ولا يعالج عمليات شحن مباشرة. جميع الأسماء والعلامات التجارية والشعارات المذكورة هي ملك لأصحابها.</p>
         <p>&copy; 2024 ادستيلر ديجتال للتسويق وتقنية المعلومات ش.ذ.م.م - جميع الحقوق محفوظة</p>
     </div>
 </footer>

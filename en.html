@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AdStiller Digital - Ooredoo Services | Recharge & Bill Payment</title>
-    <meta name="description" content="AdStiller Digital for Marketing & IT - Your informational guide to Ooredoo line recharge, bill payment, and balance top-up. Licensed company in Dubai, License No. 1075853.">
+    <title>AdStiller Digital - Ooredoo Kuwait Guide | Recharge & Bill Payment</title>
+    <meta name="description" content="An independent informational guide by AdStiller Digital about Ooredoo Kuwait services - balance recharge, bill payment, plans, and offers. Licensed company in Dubai No. 1075853.">
     <style>
         *{margin:0;padding:0;box-sizing:border-box}
         body{font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;background:#f5f5f5;color:#333;line-height:1.6}
@@ -15,6 +15,10 @@
         .lang-toggle{display:flex;align-items:center;gap:6px;cursor:pointer;padding:8px 14px;border:2px solid #d32f2f;border-radius:25px;background:none;color:#d32f2f;font-weight:600;font-size:.9rem;transition:.3s;text-decoration:none}
         .lang-toggle:hover{background:#d32f2f;color:#fff}
         .lang-toggle svg{width:20px;height:20px;fill:currentColor}
+        .identity-bar{background:#fafafa;border-bottom:1px solid #eee;padding:8px 20px;text-align:center;font-size:.85rem;color:#666}
+        .identity-bar strong{color:#333}
+        .disclaimer-banner{background:#fff3f3;border:2px solid #f5c6c6;padding:16px 24px;margin:0;font-size:.95rem;color:#555;line-height:1.8;text-align:center}
+        .disclaimer-banner strong{color:#d32f2f}
         .side-menu-overlay{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,.5);z-index:2000}
         .side-menu-overlay.active{display:block}
         .side-menu{position:fixed;top:0;left:-300px;width:300px;height:100%;background:#fff;z-index:2001;transition:left .3s ease;padding:30px 20px;overflow-y:auto}
@@ -24,25 +28,38 @@
         .side-menu ul li{padding:12px 0;border-bottom:1px solid #eee}
         .side-menu ul li a{text-decoration:none;color:#333;font-size:1rem;font-weight:500;transition:.3s}
         .side-menu ul li a:hover{color:#d32f2f}
-        .hero{background:#fff;color:#333;padding:60px 20px;text-align:center}
-        .hero h1{font-size:2.2rem;margin-bottom:15px;font-weight:700;color:#333}
-        .hero p{font-size:1.1rem;color:#555;max-width:600px;margin:0 auto}
-        .hero-subtitle{font-size:1.1rem;color:#888;margin-bottom:35px}
+        .hero{background:#fff;color:#333;padding:50px 20px 40px;text-align:center}
+        .hero h1{font-size:2rem;margin-bottom:12px;font-weight:700;color:#333}
+        .hero p{font-size:1.05rem;color:#555;max-width:700px;margin:0 auto 10px}
+        .hero-subtitle{font-size:1.05rem;color:#888;margin-bottom:30px}
         .guide-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;max-width:900px;margin:0 auto;padding:0 10px}
         .guide-step{background:#fafafa;border-radius:14px;padding:28px 20px;text-align:center;border:1px solid #eee;transition:.3s}
         .guide-step:hover{box-shadow:0 4px 18px rgba(0,0,0,.08);transform:translateY(-3px)}
         .step-number{width:44px;height:44px;background:#d32f2f;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.2rem;font-weight:700;margin:0 auto 14px}
         .guide-step h3{font-size:1.05rem;font-weight:700;color:#333;margin-bottom:8px}
         .guide-step p{font-size:.9rem;color:#666;line-height:1.6}
-        .services-section{max-width:700px;margin:0 auto 40px;padding:0 20px;position:relative;z-index:10}
-        .service-btn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;padding:20px 30px;margin-bottom:15px;background:#d32f2f;color:#fff;border:none;border-radius:12px;font-size:1.15rem;font-weight:700;cursor:pointer;transition:all .3s;box-shadow:0 4px 15px rgba(211,47,47,.3);text-decoration:none}
-        .service-btn:hover{background:#b71c1c;transform:translateY(-2px);box-shadow:0 6px 20px rgba(211,47,47,.4)}
-        .service-btn svg{width:24px;height:24px;fill:#fff;flex-shrink:0}
+        .section-title{font-size:1.5rem;font-weight:700;color:#333;margin-bottom:20px;text-align:center;position:relative}
+        .section-title::after{content:'';display:block;width:60px;height:4px;background:#d32f2f;margin:12px auto 0;border-radius:2px}
+        .content-section{max-width:900px;margin:0 auto 50px;padding:0 20px}
+        .info-card{background:#fff;border-radius:16px;padding:35px 30px;box-shadow:0 2px 15px rgba(0,0,0,.06);margin-bottom:20px}
+        .info-card h3{font-size:1.15rem;font-weight:700;color:#d32f2f;margin-bottom:12px}
+        .info-card p,.info-card li{color:#555;font-size:.97rem;line-height:1.9}
+        .info-card ul{padding-left:20px;margin-top:8px}
+        .info-card ul li{margin-bottom:6px}
+        .plans-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+        .plan-card{background:#fff;border-radius:14px;padding:28px 24px;box-shadow:0 2px 12px rgba(0,0,0,.05);border:1px solid #eee;text-align:center}
+        .plan-card h3{font-size:1.1rem;font-weight:700;color:#333;margin-bottom:10px}
+        .plan-card .plan-type{display:inline-block;padding:4px 14px;background:#d32f2f;color:#fff;border-radius:20px;font-size:.8rem;font-weight:600;margin-bottom:12px}
+        .plan-card p{font-size:.93rem;color:#666;line-height:1.7}
+        .plan-card ul{text-align:left;padding-left:16px;margin-top:10px}
+        .plan-card ul li{font-size:.9rem;color:#555;margin-bottom:4px;line-height:1.6}
+        .tips-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+        .tip-card{background:#fff;border-radius:12px;padding:24px 22px;box-shadow:0 1px 10px rgba(0,0,0,.04);border-left:4px solid #d32f2f}
+        .tip-card h3{font-size:1rem;font-weight:700;color:#333;margin-bottom:8px}
+        .tip-card p{font-size:.92rem;color:#666;line-height:1.7}
         .about-section{max-width:900px;margin:0 auto 50px;padding:0 20px}
         .about-card{background:#fff;border-radius:16px;padding:40px 30px;box-shadow:0 2px 15px rgba(0,0,0,.06)}
-        .section-title{font-size:1.6rem;font-weight:700;color:#333;margin-bottom:20px;text-align:center;position:relative}
-        .section-title::after{content:'';display:block;width:60px;height:4px;background:#d32f2f;margin:12px auto 0;border-radius:2px}
-        .about-card p{text-align:center;color:#555;font-size:1.05rem;line-height:1.8}
+        .about-card p{text-align:center;color:#555;font-size:1.02rem;line-height:1.8}
         .faq-section{max-width:900px;margin:0 auto 50px;padding:0 20px}
         .faq-item{background:#fff;border-radius:12px;margin-bottom:10px;box-shadow:0 1px 8px rgba(0,0,0,.04);overflow:hidden}
         .faq-question{width:100%;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;background:none;border:none;cursor:pointer;font-size:1rem;font-weight:600;color:#333;text-align:left;transition:.3s}
@@ -67,23 +84,17 @@
         .footer-info-item{display:flex;align-items:flex-start;gap:10px;margin-bottom:12px}
         .footer-info-item svg{width:18px;height:18px;fill:#d32f2f;flex-shrink:0;margin-top:4px}
         .footer-bottom{max-width:1100px;margin:30px auto 0;padding-top:20px;border-top:1px solid #333;text-align:center;font-size:.85rem;color:#888}
-        .identity-bar{background:#fafafa;border-bottom:1px solid #eee;padding:8px 20px;text-align:center;font-size:.85rem;color:#666}
-        .identity-bar strong{color:#333}
         .floating-banner{position:fixed;bottom:0;left:0;right:0;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#555;padding:12px 50px 12px 20px;font-size:.82rem;line-height:1.6;text-align:center;z-index:9999;box-shadow:0 -2px 15px rgba(0,0,0,.08);border-top:1px solid rgba(0,0,0,.06)}
         .floating-banner strong{color:#333}
         .floating-banner span{color:#d32f2f;font-weight:700}
-        .floating-banner-close{position:absolute;top:50%;right:auto;left:16px;transform:translateY(-50%);background:none;border:none;color:#999;font-size:1.3rem;cursor:pointer;padding:4px 8px;line-height:1}
+        .floating-banner-close{position:absolute;top:50%;right:16px;transform:translateY(-50%);background:none;border:none;color:#999;font-size:1.3rem;cursor:pointer;padding:4px 8px;line-height:1}
         .floating-banner-close:hover{color:#333}
-        .header-btns{background:#fff;padding:10px 20px;border-bottom:1px solid #eee;overflow-x:auto;white-space:nowrap;text-align:center}
-        .header-btns a{display:inline-block;padding:10px 22px;margin:0 6px;background:#d32f2f;color:#fff;border-radius:10px;font-size:.95rem;font-weight:700;text-decoration:none;transition:.3s;white-space:nowrap}
-        .header-btns a:hover{background:#b71c1c}
         @media(max-width:768px){
-            .hero h1{font-size:1.6rem}
-            .hero p{font-size:1rem}
-            .service-btn{font-size:1rem;padding:16px 20px}
+            .hero h1{font-size:1.5rem}
+            .hero p{font-size:.95rem}
             .section-title{font-size:1.3rem}
             .footer-content{grid-template-columns:1fr;gap:30px}
-            .header-btns a{padding:8px 16px;font-size:.85rem;margin:0 4px}
+            .disclaimer-banner{font-size:.88rem;padding:14px 18px}
         }
     </style>
 </head>
@@ -101,15 +112,22 @@
 </header>
 
 <div class="identity-bar">
-    <strong>AdStiller Digital for Marketing & Information Technology L.L.C</strong> | License No: 1075853 | Dubai, UAE
+    <strong>AdStiller Digital for Marketing and Information Technology L.L.C</strong> | License No: 1075853 | Dubai, UAE
+</div>
+
+<!-- Prominent Disclaimer (Above the Fold) -->
+<div class="disclaimer-banner">
+    <strong>Disclaimer:</strong> This website is an independent informational guide operated by <strong>AdStiller Digital for Marketing and Information Technology L.L.C</strong> (License No: 1075853) and is not affiliated with, endorsed by, or officially representing Ooredoo in any way. All trademarks mentioned are the property of their respective owners.
 </div>
 
 <div class="side-menu-overlay" id="menuOverlay"></div>
 <nav class="side-menu" id="sideMenu">
     <button class="side-menu-close" id="menuClose">&times;</button>
     <ul>
-        <li><a href="#services">Services</a></li>
-        <li><a href="about-en.html">About Us</a></li>
+        <li><a href="#guide">Service Guide</a></li>
+        <li><a href="#plans">Plans & Packages</a></li>
+        <li><a href="#tips">Tips & Advice</a></li>
+        <li><a href="#about">About Us</a></li>
         <li><a href="#faq">FAQ</a></li>
         <li><a href="#legal">Legal Pages</a></li>
         <li><a href="#contact">Contact Us</a></li>
@@ -117,28 +135,145 @@
 </nav>
 
 <section class="hero">
-    <h1>Ooredoo Digital Services</h1>
-    <p class="hero-subtitle">Your Step-by-Step Guide to Ooredoo Services</p>
-    <div class="guide-steps">
+    <h1>Ooredoo Kuwait Services Guide</h1>
+    <p class="hero-subtitle">An Independent Guide by AdStiller Digital</p>
+    <p>A comprehensive and detailed guide to help you understand Ooredoo Kuwait services including balance recharge, bill payment, and choosing the right plan. We provide useful informational content to simplify your experience.</p>
+
+    <div class="guide-steps" style="margin-top:35px">
         <div class="guide-step">
             <div class="step-number">1</div>
-            <h3>Choose a Service</h3>
-            <p>Learn about the service you need: line recharge, bill payment, or Ooredoo balance top-up</p>
+            <h3>Learn About the Service</h3>
+            <p>Read detailed information about balance recharge, bill payment, or available plans</p>
         </div>
         <div class="guide-step">
             <div class="step-number">2</div>
-            <h3>Enter Phone Number</h3>
-            <p>You will need the Ooredoo phone number you want to recharge or pay the bill for</p>
+            <h3>Choose the Right Plan</h3>
+            <p>Compare different plans and packages to find what suits your needs and budget</p>
         </div>
         <div class="guide-step">
             <div class="step-number">3</div>
-            <h3>Select Amount</h3>
-            <p>Choose the recharge value or amount from the denominations available on Ooredoo</p>
+            <h3>Prepare Your Details</h3>
+            <p>Make sure you have your phone number and payment method ready before starting</p>
         </div>
         <div class="guide-step">
             <div class="step-number">4</div>
-            <h3>Complete Payment</h3>
-            <p>Pay through Ooredoo's official channels via credit card or other available payment methods</p>
+            <h3>Complete the Process</h3>
+            <p>Go to Ooredoo's official channels (app or official website) to complete the recharge or payment</p>
+        </div>
+    </div>
+</section>
+
+<!-- Detailed Informational Content Section -->
+<section class="content-section" id="guide">
+    <h2 class="section-title">Ooredoo Kuwait Balance Recharge Guide</h2>
+    <br>
+
+    <div class="info-card">
+        <h3>Available Recharge Methods</h3>
+        <p>Ooredoo Kuwait offers several official methods for balance recharge. Here are the main options available:</p>
+        <ul>
+            <li><strong>Ooredoo Official App:</strong> Download the Ooredoo app from the app store and recharge directly through the app using a credit or debit card.</li>
+            <li><strong>Official Website:</strong> Visit the official Ooredoo Kuwait website and use the online recharge service.</li>
+            <li><strong>Recharge Cards:</strong> Purchase recharge cards from authorized outlets such as cooperative societies and phone shops.</li>
+            <li><strong>Self-Service Machines:</strong> Use self-service kiosks available in malls and public places across Kuwait.</li>
+            <li><strong>Banks & Payment Apps:</strong> Many Kuwaiti banks offer Ooredoo balance recharge through their mobile banking apps.</li>
+        </ul>
+    </div>
+
+    <div class="info-card">
+        <h3>How to Pay Your Ooredoo Bill</h3>
+        <p>If you are on a postpaid plan, you can pay your bill through several methods:</p>
+        <ul>
+            <li><strong>Pay via App:</strong> Open the Ooredoo app > Go to Bills section > Select "Pay Bill" > Enter payment details.</li>
+            <li><strong>Pay via Website:</strong> Log in to your account on the official Ooredoo website and use the online bill payment service.</li>
+            <li><strong>Pay at Branches:</strong> Visit any Ooredoo branch across Kuwait and pay by cash or card.</li>
+            <li><strong>Auto-Debit:</strong> Activate the automatic deduction service from your bank account to pay your bill automatically every month.</li>
+        </ul>
+    </div>
+
+    <div class="info-card">
+        <h3>Check Your Current Balance</h3>
+        <p>You can check your Ooredoo Kuwait balance through:</p>
+        <ul>
+            <li><strong>Short Code:</strong> Dial *121# from your phone to check your remaining balance.</li>
+            <li><strong>Ooredoo App:</strong> Your balance is displayed directly on the app's home screen after logging in.</li>
+            <li><strong>Customer Service:</strong> Call 121 from an Ooredoo line to speak with customer service.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- Plans Section -->
+<section class="content-section" id="plans">
+    <h2 class="section-title">Plan Types & Packages</h2>
+    <br>
+    <div class="plans-grid">
+        <div class="plan-card">
+            <span class="plan-type">Prepaid</span>
+            <h3>Prepaid Lines</h3>
+            <p>Prepaid lines suitable for those who prefer to control their spending:</p>
+            <ul>
+                <li>Top up balance as needed</li>
+                <li>Daily, weekly and monthly data packages</li>
+                <li>Local and international call packages</li>
+                <li>Rotating offers and discounts</li>
+                <li>No monthly contract commitment</li>
+            </ul>
+        </div>
+        <div class="plan-card">
+            <span class="plan-type">Postpaid</span>
+            <h3>Monthly Billing Plans</h3>
+            <p>Postpaid lines for regular usage:</p>
+            <ul>
+                <li>Fixed monthly bill</li>
+                <li>Larger data and internet bundles</li>
+                <li>Included call minutes</li>
+                <li>Device installment options</li>
+                <li>Additional services and perks</li>
+            </ul>
+        </div>
+        <div class="plan-card">
+            <span class="plan-type">Internet</span>
+            <h3>Internet Packages</h3>
+            <p>Various internet packages to suit all needs:</p>
+            <ul>
+                <li>Daily internet packages (1-3 KWD)</li>
+                <li>Weekly packages at reduced prices</li>
+                <li>Monthly packages with large data caps</li>
+                <li>Home internet (5G and 4G)</li>
+                <li>Student and youth packages</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- Tips Section -->
+<section class="content-section" id="tips">
+    <h2 class="section-title">Useful Tips & Advice</h2>
+    <br>
+    <div class="tips-grid">
+        <div class="tip-card">
+            <h3>Save on Your Bill</h3>
+            <p>Review your monthly usage through the Ooredoo app and choose a plan that matches your actual usage. Enabling notifications helps you track consumption in real time.</p>
+        </div>
+        <div class="tip-card">
+            <h3>Protect Your Account</h3>
+            <p>Enable a PIN code for your SIM and never share your account details. Use a strong password for your Ooredoo online account and enable two-factor authentication.</p>
+        </div>
+        <div class="tip-card">
+            <h3>Take Advantage of Offers</h3>
+            <p>Follow the Ooredoo app and their social media accounts to stay updated on the latest exclusive offers and discounts launched regularly.</p>
+        </div>
+        <div class="tip-card">
+            <h3>International Roaming</h3>
+            <p>Before traveling, activate a suitable roaming package from the app to avoid high charges. Ooredoo offers roaming packages for most popular destinations.</p>
+        </div>
+        <div class="tip-card">
+            <h3>Number Portability</h3>
+            <p>If you want to switch to Ooredoo while keeping your current number, you can request Number Portability (MNP) by visiting an Ooredoo branch with your ID.</p>
+        </div>
+        <div class="tip-card">
+            <h3>Customer Service</h3>
+            <p>For immediate support, call 121 from an Ooredoo line or 1805555 from any other line. Live chat is also available through the app and official website.</p>
         </div>
     </div>
 </section>
@@ -146,7 +281,7 @@
 <section class="about-section" id="about">
     <div class="about-card">
         <h2 class="section-title">About Us</h2>
-        <p>AdStiller Digital for Marketing and Information Technology L.L.C (License No: 1075853) is a limited liability company licensed by the Department of Economy and Tourism in Dubai, specializing in digital marketing and IT solutions. This website provides an informational guide that shows Ooredoo customers how to recharge their balance and pay bills through official channels. We do not provide any payment or money collection services.</p>
+        <p>AdStiller Digital for Marketing and Information Technology L.L.C (License No: 1075853) is a limited liability company licensed by the Department of Economy and Tourism in Dubai. This website provides an independent informational guide that helps Ooredoo Kuwait customers understand balance recharge, bill payment, and plan selection through official channels. We do not collect any payments or process recharge transactions directly.</p>
         <p style="margin-top:15px"><a href="about-en.html" style="color:#d32f2f;font-weight:700;text-decoration:none">More about the company &rarr;</a></p>
     </div>
 </section>
@@ -160,7 +295,7 @@
             <span>What is this website and what service does it provide?</span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
-        <div class="faq-answer"><div class="faq-answer-inner">This website is an informational guide and referral page designed to help visitors understand the steps for recharging Ooredoo Kuwait balance and navigate through the designated buttons to the official platform to complete the process.</div></div>
+        <div class="faq-answer"><div class="faq-answer-inner">This website is an independent informational guide operated by AdStiller Digital for Marketing and Information Technology L.L.C. It aims to provide comprehensive and useful information about Ooredoo Kuwait services such as balance recharge, bill payment, and plan selection. The website does not conduct any financial transactions or direct recharges.</div></div>
     </div>
 
     <div class="faq-item">
@@ -168,12 +303,12 @@
             <span>Is this website affiliated with Ooredoo or an official agent?</span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
-        <div class="faq-answer"><div class="faq-answer-inner">No, this website is a completely independent platform and is not affiliated with Ooredoo, nor does it represent or act as an official agent for Ooredoo in any way.</div></div>
+        <div class="faq-answer"><div class="faq-answer-inner">No, this website is a completely independent platform and is not affiliated with Ooredoo, nor does it represent or act as an official agent for Ooredoo in any way. We provide informational guidance only.</div></div>
     </div>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>Who is responsible for managing and operating this website?</span>
+            <span>Who is responsible for managing this website?</span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
         <div class="faq-answer"><div class="faq-answer-inner">This website is managed by AdStiller Digital for Marketing and Information Technology L.L.C, a limited liability company licensed by the Department of Economy and Tourism in Dubai under License No. 1075853, located at Office 18/430 in Al Khabaisi, Dubai.</div></div>
@@ -181,50 +316,26 @@
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>Why am I redirected to an external website when I click the buttons?</span>
+            <span>How can I recharge my Ooredoo Kuwait balance?</span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
-        <div class="faq-answer"><div class="faq-answer-inner">Because this website functions as a referral guide only and does not provide recharge services or process transactions itself. When you click the referral buttons, you are redirected to the external destination designated for the service.</div></div>
+        <div class="faq-answer"><div class="faq-answer-inner">You can recharge your balance through several official methods: the official Ooredoo app, Ooredoo's website, recharge cards from retail outlets, self-service kiosks, or through Kuwaiti banking apps. Read the detailed section above to learn more about each method.</div></div>
     </div>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>How do I use this guide to reach the balance recharge page?</span>
+            <span>What is the difference between prepaid and postpaid lines?</span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
-        <div class="faq-answer"><div class="faq-answer-inner">You can read the informational content available on the page, then choose the appropriate path and click the referral button to navigate to the relevant platform for completing the balance recharge.</div></div>
+        <div class="faq-answer"><div class="faq-answer-inner">Prepaid lines require you to top up balance before usage and give you full control over spending with no monthly contract. Postpaid lines work on a monthly billing system and offer larger data and call bundles with the option to purchase devices in installments.</div></div>
     </div>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>Can I recharge balance for a number other than mine in Kuwait?</span>
+            <span>Can I recharge balance for another number in Kuwait?</span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
-        <div class="faq-answer"><div class="faq-answer-inner">Typically, the beneficiary's number is specified and entered on the platform you are redirected to, based on the options available there. This website's role is limited to guidance and referral only.</div></div>
-    </div>
-
-    <div class="faq-item">
-        <button class="faq-question">
-            <span>Does the information cover both prepaid and postpaid lines?</span>
-            <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
-        </button>
-        <div class="faq-answer"><div class="faq-answer-inner">The guide provides general introductory information about balance recharge and bill payment options, while the platform you are redirected to determines the actual details, packages, and services available at the time of use.</div></div>
-    </div>
-
-    <div class="faq-item">
-        <button class="faq-question">
-            <span>What information will I need when redirected to recharge balance?</span>
-            <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
-        </button>
-        <div class="faq-answer"><div class="faq-answer-inner">When redirected to the designated service platform, you will typically need the target phone number and the payment method accepted on that platform, without entering any payment information on this website.</div></div>
-    </div>
-
-    <div class="faq-item">
-        <button class="faq-question">
-            <span>Are there minimum or maximum limits for recharge amounts?</span>
-            <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
-        </button>
-        <div class="faq-answer"><div class="faq-answer-inner">Minimum and maximum limits or any operational fees depend on the entity operating the balance service and the platform you are redirected to, not on this informational guide.</div></div>
+        <div class="faq-answer"><div class="faq-answer-inner">Yes, most recharge methods allow you to top up another number. When using the Ooredoo app or official website, you can enter the beneficiary's number you wish to recharge.</div></div>
     </div>
 
     <div class="faq-item">
@@ -232,47 +343,23 @@
             <span>Does this website collect payments or store my bank card details?</span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
-        <div class="faq-answer"><div class="faq-answer-inner">No, this website does not collect any payments and does not request or store bank card details or users' financial information.</div></div>
+        <div class="faq-answer"><div class="faq-answer-inner">No, this website does not collect any payments and does not request or store bank card details or users' financial information. The website provides informational guidance only.</div></div>
     </div>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>Is it safe to navigate through the referral links on this page?</span>
+            <span>How do I contact Ooredoo Kuwait customer service?</span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
-        <div class="faq-answer"><div class="faq-answer-inner">Yes, the links and buttons are designed to take visitors directly to the clearly stated destination without concealment. It is always recommended to verify the page URL and displayed information before completing any action on any external website.</div></div>
+        <div class="faq-answer"><div class="faq-answer-inner">You can contact Ooredoo Kuwait customer service by calling 121 from an Ooredoo line, or 1805555 from any other line. Live chat is also available through the Ooredoo app and official website, as well as their social media accounts.</div></div>
     </div>
 
     <div class="faq-item">
         <button class="faq-question">
-            <span>How is my data handled when browsing this website?</span>
+            <span>How can I contact this website's management?</span>
             <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
         </button>
-        <div class="faq-answer"><div class="faq-answer-inner">We comply with the privacy policy outlined in the footer, and we do not request financial data or sensitive information for browsing the informational guide.</div></div>
-    </div>
-
-    <div class="faq-item">
-        <button class="faq-question">
-            <span>What should I do if I encounter a problem during recharge or payment on the other website?</span>
-            <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
-        </button>
-        <div class="faq-answer"><div class="faq-answer-inner">If any issue occurs related to the recharge, payment, or balance after redirection, you should contact the technical support of the service provider on the platform you were redirected to. For any inquiries about this guide's content, you can contact us.</div></div>
-    </div>
-
-    <div class="faq-item">
-        <button class="faq-question">
-            <span>Is browsing this guide and using the referral buttons free?</span>
-            <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
-        </button>
-        <div class="faq-answer"><div class="faq-answer-inner">Yes, browsing the informational content and navigating through the referral links on this website is available free of charge with no fees from our side.</div></div>
-    </div>
-
-    <div class="faq-item">
-        <button class="faq-question">
-            <span>How can I contact the website management?</span>
-            <svg class="arrow" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
-        </button>
-        <div class="faq-answer"><div class="faq-answer-inner">You can contact the management of AdStiller Digital for Marketing and Information Technology L.L.C through the contact details and email address listed at the bottom of the page (footer).</div></div>
+        <div class="faq-answer"><div class="faq-answer-inner">You can contact AdStiller Digital for Marketing and Information Technology L.L.C via email at Romkuzin@gmail.com or by phone at +971-504370089.</div></div>
     </div>
 </section>
 
@@ -280,7 +367,7 @@
     <h2 class="section-title">Legal Pages</h2>
     <br>
     <div style="background:#fff3f3;border:1px solid #f5c6c6;border-radius:12px;padding:18px 24px;margin-bottom:20px;font-size:.93rem;color:#555;line-height:1.7;text-align:center">
-        <strong style="color:#d32f2f">Disclaimer:</strong> This website is an independent informational guide and referral page operated by AdStiller Digital for Marketing and Information Technology L.L.C (License No: 1075853). It does not represent Ooredoo nor is it affiliated with Ooredoo through any partnership or official agency. The website does not collect payments or process recharge transactions directly. All names, trademarks, and logos mentioned are the property of their respective owners.
+        <strong style="color:#d32f2f">Disclaimer:</strong> This website is an independent informational guide operated by AdStiller Digital for Marketing and Information Technology L.L.C (License No: 1075853). It does not represent Ooredoo nor is it affiliated with Ooredoo through any partnership or official agency. The website does not collect payments or process recharge transactions directly. All names, trademarks, and logos mentioned are the property of their respective owners.
     </div>
     <div class="legal-links">
         <a href="about-en.html" class="legal-link">
@@ -337,15 +424,16 @@
         <div class="footer-col">
             <h3>Quick Links</h3>
             <ul>
-                <li><a href="#services">Services</a></li>
+                <li><a href="#guide">Service Guide</a></li>
+                <li><a href="#plans">Plans & Packages</a></li>
+                <li><a href="#tips">Tips & Advice</a></li>
                 <li><a href="#about">About Us</a></li>
                 <li><a href="#faq">FAQ</a></li>
-                <li><a href="#legal">Legal Pages</a></li>
             </ul>
         </div>
     </div>
     <div class="footer-bottom">
-        <p style="margin-bottom:10px;color:#aaa;font-size:.82rem;line-height:1.7;max-width:800px;margin-left:auto;margin-right:auto">Disclaimer: This website is an independent informational guide and referral page operated by AdStiller Digital for Marketing and Information Technology L.L.C (License No: 1075853). It does not represent Ooredoo nor is it affiliated with Ooredoo through any partnership or official agency. The website does not collect payments or process recharge transactions directly. All names, trademarks, and logos mentioned are the property of their respective owners.</p>
+        <p style="margin-bottom:10px;color:#aaa;font-size:.82rem;line-height:1.7;max-width:800px;margin-left:auto;margin-right:auto">Disclaimer: This website is an independent informational guide operated by AdStiller Digital for Marketing and Information Technology L.L.C (License No: 1075853). It does not represent Ooredoo nor is it affiliated with Ooredoo through any partnership or official agency. The website does not collect payments or process recharge transactions directly. All names, trademarks, and logos mentioned are the property of their respective owners.</p>
         <p>&copy; 2024 AdStiller Digital for Marketing & IT L.L.C - All Rights Reserved</p>
     </div>
 </footer>
