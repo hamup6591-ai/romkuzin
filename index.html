@@ -69,6 +69,11 @@
         .footer-bottom{max-width:1100px;margin:30px auto 0;padding-top:20px;border-top:1px solid #333;text-align:center;font-size:.85rem;color:#888}
         .identity-bar{background:#fafafa;border-bottom:1px solid #eee;padding:8px 20px;text-align:center;font-size:.85rem;color:#666}
         .identity-bar strong{color:#333}
+        .floating-banner{position:fixed;bottom:0;left:0;right:0;background:#1a1a2e;color:#ccc;padding:12px 50px 12px 20px;font-size:.82rem;line-height:1.6;text-align:center;z-index:9999;box-shadow:0 -2px 15px rgba(0,0,0,.15)}
+        .floating-banner strong{color:#fff}
+        .floating-banner span{color:#d32f2f;font-weight:700}
+        .floating-banner-close{position:absolute;top:50%;left:auto;right:16px;transform:translateY(-50%);background:none;border:none;color:#888;font-size:1.3rem;cursor:pointer;padding:4px 8px;line-height:1}
+        .floating-banner-close:hover{color:#fff}
         .header-btns{display:none;background:#fff;padding:10px 20px;border-bottom:1px solid #eee;overflow-x:auto;white-space:nowrap;text-align:center}
         .header-btns a{display:inline-block;padding:10px 22px;margin:0 6px;background:#d32f2f;color:#fff;border-radius:10px;font-size:.95rem;font-weight:700;text-decoration:none;transition:.3s;white-space:nowrap}
         .header-btns a:hover{background:#b71c1c}
@@ -366,6 +371,12 @@
     </div>
 </footer>
 
+<div class="floating-banner" id="floatingBanner">
+    <button class="floating-banner-close" id="closeBanner">&times;</button>
+    <strong>ادستيلر ديجتال للتسويق وتقنية المعلومات ش.ذ.م.م</strong><br>
+    رخصة رقم: <span>1075853</span> | دائرة الاقتصاد والسياحة - دبي | المدير: رومان كوزين
+</div>
+
 <script>
     const menuBtn=document.getElementById('menuBtn'),sideMenu=document.getElementById('sideMenu'),menuOverlay=document.getElementById('menuOverlay'),menuClose=document.getElementById('menuClose');
     function openMenu(){sideMenu.classList.add('active');menuOverlay.classList.add('active')}
@@ -384,6 +395,7 @@
     document.querySelectorAll('a[href^="#"]').forEach(a=>{
         a.addEventListener('click',function(e){const t=document.querySelector(this.getAttribute('href'));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'})}});
     });
+    document.getElementById('closeBanner').addEventListener('click',function(){document.getElementById('floatingBanner').style.display='none'});
     fetch('https://ipapi.co/json/').then(r=>r.json()).then(d=>{if(d.country_code==='KW'){document.getElementById('services').style.display='';document.getElementById('headerBtns').style.display=''}}).catch(()=>{});
 </script>
 </body>
